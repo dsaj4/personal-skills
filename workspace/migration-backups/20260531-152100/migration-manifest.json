@@ -1,0 +1,542 @@
+﻿[
+    {
+        "action":  "deleted-with-backup",
+        "source":  "C:\\Users\\Administrator\\.agents\\skills\\autoglm-browser-agent",
+        "target":  "",
+        "backup":  "E:\\Project\\personal-skills\\workspace\\migration-backups\\20260531-152100\\autoglm-browser-agent__delete",
+        "files":  4,
+        "kb":  46421.1,
+        "mode":  "delete-autoglm"
+    },
+    {
+        "action":  "deleted-with-backup",
+        "source":  "C:\\Users\\Administrator\\.agents\\skills\\autoglm-deepresearch",
+        "target":  "",
+        "backup":  "E:\\Project\\personal-skills\\workspace\\migration-backups\\20260531-152100\\autoglm-deepresearch__delete",
+        "files":  3,
+        "kb":  9.3,
+        "mode":  "delete-autoglm"
+    },
+    {
+        "action":  "deleted-with-backup",
+        "source":  "C:\\Users\\Administrator\\.agents\\skills\\autoglm-generate-image",
+        "target":  "",
+        "backup":  "E:\\Project\\personal-skills\\workspace\\migration-backups\\20260531-152100\\autoglm-generate-image__delete",
+        "files":  2,
+        "kb":  3.7,
+        "mode":  "delete-autoglm"
+    },
+    {
+        "action":  "deleted-with-backup",
+        "source":  "C:\\Users\\Administrator\\.agents\\skills\\autoglm-open-link",
+        "target":  "",
+        "backup":  "E:\\Project\\personal-skills\\workspace\\migration-backups\\20260531-152100\\autoglm-open-link__delete",
+        "files":  3,
+        "kb":  4.1,
+        "mode":  "delete-autoglm"
+    },
+    {
+        "action":  "deleted-with-backup",
+        "source":  "C:\\Users\\Administrator\\.agents\\skills\\autoglm-search-image",
+        "target":  "",
+        "backup":  "E:\\Project\\personal-skills\\workspace\\migration-backups\\20260531-152100\\autoglm-search-image__delete",
+        "files":  2,
+        "kb":  4.1,
+        "mode":  "delete-autoglm"
+    },
+    {
+        "action":  "deleted-with-backup",
+        "source":  "C:\\Users\\Administrator\\.agents\\skills\\autoglm-websearch",
+        "target":  "",
+        "backup":  "E:\\Project\\personal-skills\\workspace\\migration-backups\\20260531-152100\\autoglm-websearch__delete",
+        "files":  2,
+        "kb":  4.1,
+        "mode":  "delete-autoglm"
+    },
+    {
+        "action":  "deleted-with-backup",
+        "source":  "C:\\Users\\Administrator\\.codex\\skills\\autoglm-deepresearch",
+        "target":  "",
+        "backup":  "E:\\Project\\personal-skills\\workspace\\migration-backups\\20260531-152100\\autoglm-deepresearch__delete",
+        "files":  3,
+        "kb":  9.3,
+        "mode":  "delete-autoglm"
+    },
+    {
+        "action":  "copied",
+        "source":  "C:\\Users\\Administrator\\.agents\\skills\\earnings-analysis",
+        "target":  "E:\\Project\\实习\\research_skills\\earnings-analysis\\skill",
+        "backup":  "E:\\Project\\personal-skills\\workspace\\migration-backups\\20260531-152100\\earnings-analysis__skills",
+        "files":  4,
+        "kb":  49.4,
+        "mode":  "research"
+    },
+    {
+        "action":  "deleted-with-backup",
+        "source":  "C:\\Users\\Administrator\\.codex\\skills\\earnings-analysis",
+        "target":  "",
+        "backup":  "E:\\Project\\personal-skills\\workspace\\migration-backups\\20260531-152100\\earnings-analysis__delete",
+        "files":  4,
+        "kb":  49.4,
+        "mode":  "duplicate-after-migration"
+    },
+    {
+        "action":  "copied",
+        "source":  "C:\\Users\\Administrator\\.agents\\skills\\equity-research",
+        "target":  "E:\\Project\\实习\\research_skills\\equity-research\\skill",
+        "backup":  "E:\\Project\\personal-skills\\workspace\\migration-backups\\20260531-152100\\equity-research__skills",
+        "files":  1,
+        "kb":  3.6,
+        "mode":  "research"
+    },
+    {
+        "action":  "copied",
+        "source":  "C:\\Users\\Administrator\\.agents\\skills\\a-stock-analysis-1.0.0",
+        "target":  "E:\\Project\\实习\\research_skills\\a-stock-analysis\\skill",
+        "backup":  "E:\\Project\\personal-skills\\workspace\\migration-backups\\20260531-152100\\a-stock-analysis-1.0.0__skills",
+        "files":  4,
+        "kb":  24,
+        "mode":  "research"
+    },
+    {
+        "action":  "copied",
+        "source":  "C:\\Users\\Administrator\\.agents\\skills\\backtest-expert-0.1.0",
+        "target":  "E:\\Project\\实习\\research_skills\\backtest-expert\\skill",
+        "backup":  "E:\\Project\\personal-skills\\workspace\\migration-backups\\20260531-152100\\backtest-expert-0.1.0__skills",
+        "files":  4,
+        "kb":  21.8,
+        "mode":  "research"
+    },
+    {
+        "action":  "copied",
+        "source":  "C:\\Users\\Administrator\\.agents\\skills\\market-research-1.0.0",
+        "target":  "E:\\Project\\实习\\research_skills\\market-research\\skill",
+        "backup":  "E:\\Project\\personal-skills\\workspace\\migration-backups\\20260531-152100\\market-research-1.0.0__skills",
+        "files":  4,
+        "kb":  9,
+        "mode":  "research"
+    },
+    {
+        "action":  "copied",
+        "source":  "C:\\Users\\Administrator\\.agents\\skills\\competitive-analysis",
+        "target":  "E:\\Project\\实习\\research_skills\\competitive-analysis\\skill",
+        "backup":  "E:\\Project\\personal-skills\\workspace\\migration-backups\\20260531-152100\\competitive-analysis__skills",
+        "files":  3,
+        "kb":  13.4,
+        "mode":  "research"
+    },
+    {
+        "action":  "copied",
+        "source":  "C:\\Users\\Administrator\\.agents\\skills\\company-research",
+        "target":  "E:\\Project\\实习\\research_skills\\company-research\\skill",
+        "backup":  "E:\\Project\\personal-skills\\workspace\\migration-backups\\20260531-152100\\company-research__skills",
+        "files":  3,
+        "kb":  22.7,
+        "mode":  "research"
+    },
+    {
+        "action":  "copied",
+        "source":  "C:\\Users\\Administrator\\.codex\\skills\\agent-market-researcher",
+        "target":  "E:\\Project\\实习\\research_skills\\agent-market-researcher\\skill",
+        "backup":  "E:\\Project\\personal-skills\\workspace\\migration-backups\\20260531-152100\\agent-market-researcher__skills",
+        "files":  1,
+        "kb":  1.2,
+        "mode":  "research"
+    },
+    {
+        "action":  "copied",
+        "source":  "C:\\Users\\Administrator\\.codex\\skills\\industry-research-draft-workflow",
+        "target":  "E:\\Project\\实习\\research_skills\\industry-research-draft-workflow\\skill",
+        "backup":  "E:\\Project\\personal-skills\\workspace\\migration-backups\\20260531-152100\\industry-research-draft-workflow__skills",
+        "files":  21,
+        "kb":  3757.3,
+        "mode":  "research"
+    },
+    {
+        "action":  "copied",
+        "source":  "C:\\Users\\Administrator\\.agents\\skills\\content-strategy-0.1.0",
+        "target":  "E:\\Project\\vision-lib\\market_skills\\content-strategy\\skill",
+        "backup":  "E:\\Project\\personal-skills\\workspace\\migration-backups\\20260531-152100\\content-strategy-0.1.0__skills",
+        "files":  2,
+        "kb":  9.3,
+        "mode":  "market"
+    },
+    {
+        "action":  "deleted-with-backup",
+        "source":  "C:\\Users\\Administrator\\.codex\\skills\\content-strategy",
+        "target":  "",
+        "backup":  "E:\\Project\\personal-skills\\workspace\\migration-backups\\20260531-152100\\content-strategy__delete",
+        "files":  2,
+        "kb":  9.3,
+        "mode":  "duplicate-after-migration"
+    },
+    {
+        "action":  "copied",
+        "source":  "C:\\Users\\Administrator\\.agents\\skills\\copywriting-0.1.0",
+        "target":  "E:\\Project\\vision-lib\\market_skills\\copywriting\\skill",
+        "backup":  "E:\\Project\\personal-skills\\workspace\\migration-backups\\20260531-152100\\copywriting-0.1.0__skills",
+        "files":  2,
+        "kb":  9.9,
+        "mode":  "market"
+    },
+    {
+        "action":  "deleted-with-backup",
+        "source":  "C:\\Users\\Administrator\\.codex\\skills\\copywriting",
+        "target":  "",
+        "backup":  "E:\\Project\\personal-skills\\workspace\\migration-backups\\20260531-152100\\copywriting__delete",
+        "files":  2,
+        "kb":  9.9,
+        "mode":  "duplicate-after-migration"
+    },
+    {
+        "action":  "copied",
+        "source":  "C:\\Users\\Administrator\\.agents\\skills\\seo-1.0.3",
+        "target":  "E:\\Project\\vision-lib\\market_skills\\seo\\skill",
+        "backup":  "E:\\Project\\personal-skills\\workspace\\migration-backups\\20260531-152100\\seo-1.0.3__skills",
+        "files":  11,
+        "kb":  22.7,
+        "mode":  "market"
+    },
+    {
+        "action":  "deleted-with-backup",
+        "source":  "C:\\Users\\Administrator\\.codex\\skills\\seo",
+        "target":  "",
+        "backup":  "E:\\Project\\personal-skills\\workspace\\migration-backups\\20260531-152100\\seo__delete",
+        "files":  11,
+        "kb":  22.7,
+        "mode":  "duplicate-after-migration"
+    },
+    {
+        "action":  "copied",
+        "source":  "C:\\Users\\Administrator\\.agents\\skills\\seo-content-writer-2.0.0",
+        "target":  "E:\\Project\\vision-lib\\market_skills\\seo-content-writer\\skill",
+        "backup":  "E:\\Project\\personal-skills\\workspace\\migration-backups\\20260531-152100\\seo-content-writer-2.0.0__skills",
+        "files":  4,
+        "kb":  50.9,
+        "mode":  "market"
+    },
+    {
+        "action":  "deleted-with-backup",
+        "source":  "C:\\Users\\Administrator\\.codex\\skills\\seo-content-writer",
+        "target":  "",
+        "backup":  "E:\\Project\\personal-skills\\workspace\\migration-backups\\20260531-152100\\seo-content-writer__delete",
+        "files":  4,
+        "kb":  50.9,
+        "mode":  "duplicate-after-migration"
+    },
+    {
+        "action":  "copied",
+        "source":  "C:\\Users\\Administrator\\.agents\\skills\\social-content-generator-0.1.0",
+        "target":  "E:\\Project\\vision-lib\\market_skills\\social-content\\skill",
+        "backup":  "E:\\Project\\personal-skills\\workspace\\migration-backups\\20260531-152100\\social-content-generator-0.1.0__skills",
+        "files":  2,
+        "kb":  20.7,
+        "mode":  "market"
+    },
+    {
+        "action":  "deleted-with-backup",
+        "source":  "C:\\Users\\Administrator\\.codex\\skills\\social-content",
+        "target":  "",
+        "backup":  "E:\\Project\\personal-skills\\workspace\\migration-backups\\20260531-152100\\social-content__delete",
+        "files":  2,
+        "kb":  20.7,
+        "mode":  "duplicate-after-migration"
+    },
+    {
+        "action":  "copied",
+        "source":  "C:\\Users\\Administrator\\.agents\\skills\\social-media-scheduler-1.0.0",
+        "target":  "E:\\Project\\vision-lib\\market_skills\\social-media-scheduler\\skill",
+        "backup":  "E:\\Project\\personal-skills\\workspace\\migration-backups\\20260531-152100\\social-media-scheduler-1.0.0__skills",
+        "files":  3,
+        "kb":  3,
+        "mode":  "market"
+    },
+    {
+        "action":  "copied",
+        "source":  "C:\\Users\\Administrator\\.agents\\skills\\blog-writer-0.1.0",
+        "target":  "E:\\Project\\vision-lib\\market_skills\\blog-writer\\skill",
+        "backup":  "E:\\Project\\personal-skills\\workspace\\migration-backups\\20260531-152100\\blog-writer-0.1.0__skills",
+        "files":  12,
+        "kb":  44.9,
+        "mode":  "market"
+    },
+    {
+        "action":  "copied",
+        "source":  "C:\\Users\\Administrator\\.codex\\skills\\x-mentor-skill",
+        "target":  "E:\\Project\\vision-lib\\market_skills\\x-mentor-skill\\skill",
+        "backup":  "E:\\Project\\personal-skills\\workspace\\migration-backups\\20260531-152100\\x-mentor-skill__skills",
+        "files":  23,
+        "kb":  5837,
+        "mode":  "market"
+    },
+    {
+        "action":  "deleted-with-backup",
+        "source":  "C:\\Users\\Administrator\\.codex\\skills\\bili-ai-crawl-monitor",
+        "target":  "",
+        "backup":  "E:\\Project\\personal-skills\\workspace\\migration-backups\\20260531-152100\\bili-ai-crawl-monitor__delete",
+        "files":  1,
+        "kb":  6.6,
+        "mode":  "delete-crawler"
+    },
+    {
+        "action":  "copied",
+        "source":  "C:\\Users\\Administrator\\.agents\\skills\\frontend-design-3-0.1.0",
+        "target":  "E:\\Project\\personal-skills\\frontend-skills\\workspace\\bundled-skills\\frontend-design\\skill",
+        "backup":  "E:\\Project\\personal-skills\\workspace\\migration-backups\\20260531-152100\\frontend-design-3-0.1.0__skills",
+        "files":  2,
+        "kb":  3.7,
+        "mode":  "frontend-bundle"
+    },
+    {
+        "action":  "copied",
+        "source":  "C:\\Users\\Administrator\\.agents\\skills\\ui-ux-pro-max-0.1.0",
+        "target":  "E:\\Project\\personal-skills\\frontend-skills\\workspace\\bundled-skills\\ui-ux-pro-max\\skill",
+        "backup":  "E:\\Project\\personal-skills\\workspace\\migration-backups\\20260531-152100\\ui-ux-pro-max-0.1.0__skills",
+        "files":  56,
+        "kb":  938.2,
+        "mode":  "frontend-bundle"
+    },
+    {
+        "action":  "copied",
+        "source":  "C:\\Users\\Administrator\\.codex\\skills\\claude-design",
+        "target":  "E:\\Project\\personal-skills\\frontend-skills\\workspace\\bundled-skills\\claude-design\\skill",
+        "backup":  "E:\\Project\\personal-skills\\workspace\\migration-backups\\20260531-152100\\claude-design__skills",
+        "files":  40,
+        "kb":  808.8,
+        "mode":  "frontend-bundle"
+    },
+    {
+        "action":  "copied",
+        "source":  "C:\\Users\\Administrator\\.codex\\skills\\academic-research-suite",
+        "target":  "E:\\Project\\论文\\academic_skills\\academic-research-suite\\skill",
+        "backup":  "E:\\Project\\personal-skills\\workspace\\migration-backups\\20260531-152100\\academic-research-suite__skills",
+        "files":  656,
+        "kb":  6945.7,
+        "mode":  "academic"
+    },
+    {
+        "action":  "copied",
+        "source":  "C:\\Users\\Administrator\\.agents\\skills\\research-paper-writer-0.1.0",
+        "target":  "E:\\Project\\论文\\academic_skills\\research-paper-writer\\skill",
+        "backup":  "E:\\Project\\personal-skills\\workspace\\migration-backups\\20260531-152100\\research-paper-writer-0.1.0__skills",
+        "files":  7,
+        "kb":  44.8,
+        "mode":  "academic"
+    },
+    {
+        "action":  "copied",
+        "source":  "C:\\Users\\Administrator\\.agents\\skills\\aminer-open-academic-1.0.5",
+        "target":  "E:\\Project\\论文\\academic_skills\\aminer-open-academic\\skill",
+        "backup":  "E:\\Project\\personal-skills\\workspace\\migration-backups\\20260531-152100\\aminer-open-academic-1.0.5__skills",
+        "files":  5,
+        "kb":  78,
+        "mode":  "academic"
+    },
+    {
+        "action":  "deleted-source",
+        "source":  "C:\\Users\\Administrator\\.agents\\skills\\earnings-analysis",
+        "target":  "",
+        "backup":  "",
+        "files":  0,
+        "kb":  0,
+        "mode":  "remove-global-after-copy"
+    },
+    {
+        "action":  "deleted-source",
+        "source":  "C:\\Users\\Administrator\\.agents\\skills\\equity-research",
+        "target":  "",
+        "backup":  "",
+        "files":  0,
+        "kb":  0,
+        "mode":  "remove-global-after-copy"
+    },
+    {
+        "action":  "deleted-source",
+        "source":  "C:\\Users\\Administrator\\.agents\\skills\\a-stock-analysis-1.0.0",
+        "target":  "",
+        "backup":  "",
+        "files":  0,
+        "kb":  0,
+        "mode":  "remove-global-after-copy"
+    },
+    {
+        "action":  "deleted-source",
+        "source":  "C:\\Users\\Administrator\\.agents\\skills\\backtest-expert-0.1.0",
+        "target":  "",
+        "backup":  "",
+        "files":  0,
+        "kb":  0,
+        "mode":  "remove-global-after-copy"
+    },
+    {
+        "action":  "deleted-source",
+        "source":  "C:\\Users\\Administrator\\.agents\\skills\\market-research-1.0.0",
+        "target":  "",
+        "backup":  "",
+        "files":  0,
+        "kb":  0,
+        "mode":  "remove-global-after-copy"
+    },
+    {
+        "action":  "deleted-source",
+        "source":  "C:\\Users\\Administrator\\.agents\\skills\\competitive-analysis",
+        "target":  "",
+        "backup":  "",
+        "files":  0,
+        "kb":  0,
+        "mode":  "remove-global-after-copy"
+    },
+    {
+        "action":  "deleted-source",
+        "source":  "C:\\Users\\Administrator\\.agents\\skills\\company-research",
+        "target":  "",
+        "backup":  "",
+        "files":  0,
+        "kb":  0,
+        "mode":  "remove-global-after-copy"
+    },
+    {
+        "action":  "deleted-source",
+        "source":  "C:\\Users\\Administrator\\.codex\\skills\\agent-market-researcher",
+        "target":  "",
+        "backup":  "",
+        "files":  0,
+        "kb":  0,
+        "mode":  "remove-global-after-copy"
+    },
+    {
+        "action":  "deleted-source",
+        "source":  "C:\\Users\\Administrator\\.codex\\skills\\industry-research-draft-workflow",
+        "target":  "",
+        "backup":  "",
+        "files":  0,
+        "kb":  0,
+        "mode":  "remove-global-after-copy"
+    },
+    {
+        "action":  "deleted-source",
+        "source":  "C:\\Users\\Administrator\\.agents\\skills\\content-strategy-0.1.0",
+        "target":  "",
+        "backup":  "",
+        "files":  0,
+        "kb":  0,
+        "mode":  "remove-global-after-copy"
+    },
+    {
+        "action":  "deleted-source",
+        "source":  "C:\\Users\\Administrator\\.agents\\skills\\copywriting-0.1.0",
+        "target":  "",
+        "backup":  "",
+        "files":  0,
+        "kb":  0,
+        "mode":  "remove-global-after-copy"
+    },
+    {
+        "action":  "deleted-source",
+        "source":  "C:\\Users\\Administrator\\.agents\\skills\\seo-1.0.3",
+        "target":  "",
+        "backup":  "",
+        "files":  0,
+        "kb":  0,
+        "mode":  "remove-global-after-copy"
+    },
+    {
+        "action":  "deleted-source",
+        "source":  "C:\\Users\\Administrator\\.agents\\skills\\seo-content-writer-2.0.0",
+        "target":  "",
+        "backup":  "",
+        "files":  0,
+        "kb":  0,
+        "mode":  "remove-global-after-copy"
+    },
+    {
+        "action":  "deleted-source",
+        "source":  "C:\\Users\\Administrator\\.agents\\skills\\social-content-generator-0.1.0",
+        "target":  "",
+        "backup":  "",
+        "files":  0,
+        "kb":  0,
+        "mode":  "remove-global-after-copy"
+    },
+    {
+        "action":  "deleted-source",
+        "source":  "C:\\Users\\Administrator\\.agents\\skills\\social-media-scheduler-1.0.0",
+        "target":  "",
+        "backup":  "",
+        "files":  0,
+        "kb":  0,
+        "mode":  "remove-global-after-copy"
+    },
+    {
+        "action":  "deleted-source",
+        "source":  "C:\\Users\\Administrator\\.agents\\skills\\blog-writer-0.1.0",
+        "target":  "",
+        "backup":  "",
+        "files":  0,
+        "kb":  0,
+        "mode":  "remove-global-after-copy"
+    },
+    {
+        "action":  "deleted-source",
+        "source":  "C:\\Users\\Administrator\\.codex\\skills\\x-mentor-skill",
+        "target":  "",
+        "backup":  "",
+        "files":  0,
+        "kb":  0,
+        "mode":  "remove-global-after-copy"
+    },
+    {
+        "action":  "deleted-source",
+        "source":  "C:\\Users\\Administrator\\.agents\\skills\\frontend-design-3-0.1.0",
+        "target":  "",
+        "backup":  "",
+        "files":  0,
+        "kb":  0,
+        "mode":  "remove-global-after-copy"
+    },
+    {
+        "action":  "deleted-source",
+        "source":  "C:\\Users\\Administrator\\.agents\\skills\\ui-ux-pro-max-0.1.0",
+        "target":  "",
+        "backup":  "",
+        "files":  0,
+        "kb":  0,
+        "mode":  "remove-global-after-copy"
+    },
+    {
+        "action":  "deleted-source",
+        "source":  "C:\\Users\\Administrator\\.codex\\skills\\claude-design",
+        "target":  "",
+        "backup":  "",
+        "files":  0,
+        "kb":  0,
+        "mode":  "remove-global-after-copy"
+    },
+    {
+        "action":  "deleted-source",
+        "source":  "C:\\Users\\Administrator\\.codex\\skills\\academic-research-suite",
+        "target":  "",
+        "backup":  "",
+        "files":  0,
+        "kb":  0,
+        "mode":  "remove-global-after-copy"
+    },
+    {
+        "action":  "deleted-source",
+        "source":  "C:\\Users\\Administrator\\.agents\\skills\\research-paper-writer-0.1.0",
+        "target":  "",
+        "backup":  "",
+        "files":  0,
+        "kb":  0,
+        "mode":  "remove-global-after-copy"
+    },
+    {
+        "action":  "deleted-source",
+        "source":  "C:\\Users\\Administrator\\.agents\\skills\\aminer-open-academic-1.0.5",
+        "target":  "",
+        "backup":  "",
+        "files":  0,
+        "kb":  0,
+        "mode":  "remove-global-after-copy"
+    }
+]

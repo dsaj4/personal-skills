@@ -1,0 +1,4 @@
+interface:
+  display_name: "Windows CN Agent Ops"
+  short_description: "Debug Windows Chinese command issues."
+  default_prompt: "Use this skill to safely run, debug, and capture Windows command-line work involving Chinese paths, encodings, and shell boundaries."

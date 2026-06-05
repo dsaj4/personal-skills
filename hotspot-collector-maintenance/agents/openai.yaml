@@ -1,0 +1,4 @@
+interface:
+  display_name: "Hotspot Collector Maintenance"
+  short_description: "Validate and schedule the project."
+  default_prompt: "Validate, schedule, or inspect Hotspot Collector operational status."

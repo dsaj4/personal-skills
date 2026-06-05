@@ -1,0 +1,4 @@
+interface:
+  display_name: "Hotspot Collector Feeds Reports"
+  short_description: "Generate feeds and report outputs."
+  default_prompt: "Generate feeds or inspect report-stage outputs in Hotspot Collector."

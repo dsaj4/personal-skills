@@ -1,0 +1,1780 @@
+{
+  "font_size": 0.4,
+  "font_color": "#FFFFFF",
+  "background_alpha": 0.5,
+  "background_color": "#9C27B0",
+  "Stroke": "none",
+  "type": "AIsubtitle",
+  "lang": "zh",
+  "version": "v1.7.0.4",
+  "body": [
+    {
+      "from": 0.1,
+      "to": 0.74,
+      "sid": 1,
+      "location": 2,
+      "content": "这是AI吗",
+      "music": 0.0
+    },
+    {
+      "from": 0.74,
+      "to": 1.98,
+      "sid": 2,
+      "location": 2,
+      "content": "AI真的太好用了",
+      "music": 0.0
+    },
+    {
+      "from": 1.98,
+      "to": 3.7,
+      "sid": 3,
+      "location": 2,
+      "content": "AI闪击叫AI",
+      "music": 0.0
+    },
+    {
+      "from": 3.7,
+      "to": 4.84,
+      "sid": 4,
+      "location": 2,
+      "content": "600服了",
+      "music": 0.0
+    },
+    {
+      "from": 4.84,
+      "to": 5.529,
+      "sid": 5,
+      "location": 2,
+      "content": "又是AI",
+      "music": 0.0
+    },
+    {
+      "from": 5.529,
+      "to": 7.249,
+      "sid": 6,
+      "location": 2,
+      "content": "我相信你最近在各种内容下面",
+      "music": 0.0
+    },
+    {
+      "from": 7.249,
+      "to": 9.809,
+      "sid": 7,
+      "location": 2,
+      "content": "应该都见过这样一句类似的评论",
+      "music": 0.0
+    },
+    {
+      "from": 9.809,
+      "to": 10.769,
+      "sid": 8,
+      "location": 2,
+      "content": "那几个月之前",
+      "music": 0.0
+    },
+    {
+      "from": 10.769,
+      "to": 12.54,
+      "sid": 9,
+      "location": 2,
+      "content": "其实大家把这个当成一种调侃",
+      "music": 0.0
+    },
+    {
+      "from": 12.54,
+      "to": 13.8,
+      "sid": 10,
+      "location": 2,
+      "content": "是一种梗对吧",
+      "music": 0.0
+    },
+    {
+      "from": 13.8,
+      "to": 15.14,
+      "sid": 11,
+      "location": 2,
+      "content": "你看到太离谱的东西",
+      "music": 0.0
+    },
+    {
+      "from": 15.14,
+      "to": 16.54,
+      "sid": 12,
+      "location": 2,
+      "content": "你会说哎呀",
+      "music": 0.0
+    },
+    {
+      "from": 16.54,
+      "to": 18.97,
+      "sid": 13,
+      "location": 2,
+      "content": "这是AI或者AI太好用了家人",
+      "music": 0.0
+    },
+    {
+      "from": 18.97,
+      "to": 20.01,
+      "sid": 14,
+      "location": 2,
+      "content": "但有意思的就是",
+      "music": 0.0
+    },
+    {
+      "from": 20.01,
+      "to": 21.17,
+      "sid": 15,
+      "location": 2,
+      "content": "只过了短短几个月",
+      "music": 0.0
+    },
+    {
+      "from": 21.17,
+      "to": 23.01,
+      "sid": 16,
+      "location": 2,
+      "content": "你会发现现在这句这是AI吗",
+      "music": 0.0
+    },
+    {
+      "from": 23.01,
+      "to": 25.42,
+      "sid": 17,
+      "location": 2,
+      "content": "背后的情绪它变化了",
+      "music": 0.0
+    },
+    {
+      "from": 25.42,
+      "to": 27.28,
+      "sid": 18,
+      "location": 2,
+      "content": "因为AI它又变强了",
+      "music": 0.0
+    },
+    {
+      "from": 27.28,
+      "to": 28.94,
+      "sid": 19,
+      "location": 2,
+      "content": "所以现在互联网内容消费环境",
+      "music": 0.0
+    },
+    {
+      "from": 28.94,
+      "to": 32.65,
+      "sid": 20,
+      "location": 2,
+      "content": "我觉得开始进入一种抓狐狸尾巴的状态",
+      "music": 0.0
+    },
+    {
+      "from": 32.65,
+      "to": 34.31,
+      "sid": 21,
+      "location": 2,
+      "content": "那我说的不只是国内哦",
+      "music": 0.0
+    },
+    {
+      "from": 34.31,
+      "to": 35.87,
+      "sid": 22,
+      "location": 2,
+      "content": "而是全球内容消费者",
+      "music": 0.0
+    },
+    {
+      "from": 35.87,
+      "to": 37.45,
+      "sid": 23,
+      "location": 2,
+      "content": "我自己也是这个消费者",
+      "music": 0.0
+    },
+    {
+      "from": 37.45,
+      "to": 38.79,
+      "sid": 24,
+      "location": 2,
+      "content": "你有没有过近似的体验",
+      "music": 0.0
+    },
+    {
+      "from": 38.79,
+      "to": 40.56,
+      "sid": 25,
+      "location": 2,
+      "content": "就是你点开一个新的内容",
+      "music": 0.0
+    },
+    {
+      "from": 40.56,
+      "to": 42.92,
+      "sid": 26,
+      "location": 2,
+      "content": "现在你可能根本没在关注内容本身",
+      "music": 0.0
+    },
+    {
+      "from": 42.92,
+      "to": 45.34,
+      "sid": 27,
+      "location": 2,
+      "content": "而是在看背景里的文字有没有扭曲",
+      "music": 0.0
+    },
+    {
+      "from": 45.34,
+      "to": 47.08,
+      "sid": 28,
+      "location": 2,
+      "content": "数人手上有几根手指",
+      "music": 0.0
+    },
+    {
+      "from": 47.08,
+      "to": 51.539,
+      "sid": 29,
+      "location": 2,
+      "content": "尝试辨别这到底是不是由一台电脑做给我的",
+      "music": 0.0
+    },
+    {
+      "from": 51.539,
+      "to": 53.83,
+      "sid": 30,
+      "location": 2,
+      "content": "所谓的真人的真实视频",
+      "music": 0.0
+    },
+    {
+      "from": 53.83,
+      "to": 54.79,
+      "sid": 31,
+      "location": 2,
+      "content": "可是另一方面呢",
+      "music": 0.0
+    },
+    {
+      "from": 54.79,
+      "to": 56.15,
+      "sid": 32,
+      "location": 2,
+      "content": "我自己也是做视频的人",
+      "music": 0.0
+    },
+    {
+      "from": 56.15,
+      "to": 59.07,
+      "sid": 33,
+      "location": 2,
+      "content": "我挺希望观众不是这样来看我们的内容的",
+      "music": 0.0
+    },
+    {
+      "from": 59.07,
+      "to": 60.94,
+      "sid": 34,
+      "location": 2,
+      "content": "因为情绪就完全混乱了",
+      "music": 0.0
+    },
+    {
+      "from": 60.94,
+      "to": 63.08,
+      "sid": 35,
+      "location": 2,
+      "content": "所以是一个超级矛盾的状态",
+      "music": 0.0
+    },
+    {
+      "from": 63.08,
+      "to": 65.4,
+      "sid": 36,
+      "location": 2,
+      "content": "但这就是我们这个视频想来和你聊的",
+      "music": 0.0
+    },
+    {
+      "from": 65.4,
+      "to": 66.9,
+      "sid": 37,
+      "location": 2,
+      "content": "在2026年中段",
+      "music": 0.0
+    },
+    {
+      "from": 66.9,
+      "to": 67.72,
+      "sid": 38,
+      "location": 2,
+      "content": "这个时间",
+      "music": 0.0
+    },
+    {
+      "from": 67.72,
+      "to": 70.16,
+      "sid": 39,
+      "location": 2,
+      "content": "我觉得AI已经强到了一个地步",
+      "music": 0.0
+    },
+    {
+      "from": 73.9,
+      "to": 77.62,
+      "sid": 40,
+      "location": 2,
+      "content": "呃那首先讨厌或者质疑AI的情绪其实很好理解",
+      "music": 0.0
+    },
+    {
+      "from": 77.62,
+      "to": 80.26,
+      "sid": 41,
+      "location": 2,
+      "content": "因为AI内容很容易被关联到两个词上",
+      "music": 0.0
+    },
+    {
+      "from": 80.26,
+      "to": 81.73,
+      "sid": 42,
+      "location": 2,
+      "content": "就是劣质和偷懒",
+      "music": 0.0
+    },
+    {
+      "from": 81.73,
+      "to": 83.979,
+      "sid": 43,
+      "location": 2,
+      "content": "那我不是说现在没有好的AI内容",
+      "music": 0.0
+    },
+    {
+      "from": 83.979,
+      "to": 85.179,
+      "sid": 44,
+      "location": 2,
+      "content": "你说做的好的",
+      "music": 0.0
+    },
+    {
+      "from": 85.179,
+      "to": 86.959,
+      "sid": 45,
+      "location": 2,
+      "content": "像这种很有想法的AI短片",
+      "music": 0.0
+    },
+    {
+      "from": 86.959,
+      "to": 88.659,
+      "sid": 46,
+      "location": 2,
+      "content": "还有这种水果恋爱短剧",
+      "music": 0.0
+    },
+    {
+      "from": 88.659,
+      "to": 90.139,
+      "sid": 47,
+      "location": 2,
+      "content": "你不能说它不好对吧",
+      "music": 0.0
+    },
+    {
+      "from": 90.139,
+      "to": 91.019,
+      "sid": 48,
+      "location": 2,
+      "content": "确实很搞笑",
+      "music": 0.0
+    },
+    {
+      "from": 91.019,
+      "to": 91.759,
+      "sid": 49,
+      "location": 2,
+      "content": "也很魔性",
+      "music": 0.0
+    },
+    {
+      "from": 91.759,
+      "to": 92.53,
+      "sid": 50,
+      "location": 2,
+      "content": "我也看",
+      "music": 0.0
+    },
+    {
+      "from": 92.53,
+      "to": 94.33,
+      "sid": 51,
+      "location": 2,
+      "content": "但这些AI内容之所以受欢迎",
+      "music": 0.0
+    },
+    {
+      "from": 94.33,
+      "to": 96.41,
+      "sid": 52,
+      "location": 2,
+      "content": "是因为作者借助AI这个工具",
+      "music": 0.0
+    },
+    {
+      "from": 96.41,
+      "to": 98.17,
+      "sid": 53,
+      "location": 2,
+      "content": "花费了大量的精力去打磨",
+      "music": 0.0
+    },
+    {
+      "from": 98.17,
+      "to": 99.41,
+      "sid": 54,
+      "location": 2,
+      "content": "是值得敬佩的",
+      "music": 0.0
+    },
+    {
+      "from": 99.41,
+      "to": 101.25,
+      "sid": 55,
+      "location": 2,
+      "content": "但是毕竟好的内容是少数",
+      "music": 0.0
+    },
+    {
+      "from": 101.25,
+      "to": 101.85,
+      "sid": 56,
+      "location": 2,
+      "content": "大部分",
+      "music": 0.0
+    },
+    {
+      "from": 101.85,
+      "to": 105.23,
+      "sid": 57,
+      "location": 2,
+      "content": "目前我们看到的AI作品是这种乱七八糟的文字",
+      "music": 0.0
+    },
+    {
+      "from": 105.23,
+      "to": 106.88,
+      "sid": 58,
+      "location": 2,
+      "content": "错误的视频信息",
+      "music": 0.0
+    },
+    {
+      "from": 106.88,
+      "to": 107.88,
+      "sid": 59,
+      "location": 2,
+      "content": "比如你看这个啊",
+      "music": 0.0
+    },
+    {
+      "from": 107.88,
+      "to": 109.92,
+      "sid": 60,
+      "location": 2,
+      "content": "这个俯卧撑手都飞到另一边去了",
+      "music": 0.0
+    },
+    {
+      "from": 109.92,
+      "to": 111.64,
+      "sid": 61,
+      "location": 2,
+      "content": "这是绝对侮辱我们的智商",
+      "music": 0.0
+    },
+    {
+      "from": 111.64,
+      "to": 113.24,
+      "sid": 62,
+      "location": 2,
+      "content": "那当然该骂对吧",
+      "music": 0.0
+    },
+    {
+      "from": 113.24,
+      "to": 114.479,
+      "sid": 63,
+      "location": 2,
+      "content": "这完全应该",
+      "music": 0.0
+    },
+    {
+      "from": 114.479,
+      "to": 116.199,
+      "sid": 64,
+      "location": 2,
+      "content": "但这是之前的情况",
+      "music": 0.0
+    },
+    {
+      "from": 116.199,
+      "to": 117.999,
+      "sid": 65,
+      "location": 2,
+      "content": "因为我们分得出来什么是AI",
+      "music": 0.0
+    },
+    {
+      "from": 117.999,
+      "to": 119.82,
+      "sid": 66,
+      "location": 2,
+      "content": "所以我们可以骂或者不看",
+      "music": 0.0
+    },
+    {
+      "from": 119.82,
+      "to": 121.54,
+      "sid": 67,
+      "location": 2,
+      "content": "但就是最近这五个月",
+      "music": 0.0
+    },
+    {
+      "from": 121.54,
+      "to": 123.1,
+      "sid": 68,
+      "location": 2,
+      "content": "AI它进化了",
+      "music": 0.0
+    },
+    {
+      "from": 123.1,
+      "to": 125.44,
+      "sid": 69,
+      "location": 2,
+      "content": "比如这两张图片放在一起",
+      "music": 0.0
+    },
+    {
+      "from": 125.44,
+      "to": 128.61,
+      "sid": 70,
+      "location": 2,
+      "content": "你能分清楚哪个是AI的聊天记录吗",
+      "music": 0.0
+    },
+    {
+      "from": 128.61,
+      "to": 129.23,
+      "sid": 71,
+      "location": 2,
+      "content": "那么好",
+      "music": 0.0
+    },
+    {
+      "from": 129.23,
+      "to": 130.25,
+      "sid": 72,
+      "location": 2,
+      "content": "我们公布答案",
+      "music": 0.0
+    },
+    {
+      "from": 130.25,
+      "to": 132.31,
+      "sid": 73,
+      "location": 2,
+      "content": "左边这个是伪造的",
+      "music": 0.0
+    },
+    {
+      "from": 132.31,
+      "to": 135.45,
+      "sid": 74,
+      "location": 2,
+      "content": "你可能以为AI是伪造了聊天软件的界面",
+      "music": 0.0
+    },
+    {
+      "from": 135.45,
+      "to": 136.37,
+      "sid": 75,
+      "location": 2,
+      "content": "这个图片",
+      "music": 0.0
+    },
+    {
+      "from": 136.37,
+      "to": 138.49,
+      "sid": 76,
+      "location": 2,
+      "content": "但事实上这整个图啊",
+      "music": 0.0
+    },
+    {
+      "from": 138.49,
+      "to": 140.03,
+      "sid": 77,
+      "location": 2,
+      "content": "就这整个图包括指纹",
+      "music": 0.0
+    },
+    {
+      "from": 140.03,
+      "to": 142.29,
+      "sid": 78,
+      "location": 2,
+      "content": "这个手机没有一个是真的",
+      "music": 0.0
+    },
+    {
+      "from": 142.29,
+      "to": 143.77,
+      "sid": 79,
+      "location": 2,
+      "content": "这就变得非常奇怪了",
+      "music": 0.0
+    },
+    {
+      "from": 143.77,
+      "to": 145.03,
+      "sid": 80,
+      "location": 2,
+      "content": "哪怕你再有经验",
+      "music": 0.0
+    },
+    {
+      "from": 145.03,
+      "to": 148.01,
+      "sid": 81,
+      "location": 2,
+      "content": "你很难一眼分辨出来这样的视频",
+      "music": 0.0
+    },
+    {
+      "from": 148.01,
+      "to": 149.97,
+      "sid": 82,
+      "location": 2,
+      "content": "这样的图片是不是AI",
+      "music": 0.0
+    },
+    {
+      "from": 149.97,
+      "to": 151.25,
+      "sid": 83,
+      "location": 2,
+      "content": "我都不确定",
+      "music": 0.0
+    },
+    {
+      "from": 151.25,
+      "to": 153.25,
+      "sid": 84,
+      "location": 2,
+      "content": "那我该怎么表达我的情绪呢",
+      "music": 0.0
+    },
+    {
+      "from": 153.25,
+      "to": 154.93,
+      "sid": 85,
+      "location": 2,
+      "content": "那这个时候我们唯一能做的就是",
+      "music": 0.0
+    },
+    {
+      "from": 154.93,
+      "to": 156.06,
+      "sid": 86,
+      "location": 2,
+      "content": "不管看到什么",
+      "music": 0.0
+    },
+    {
+      "from": 156.06,
+      "to": 157.4,
+      "sid": 87,
+      "location": 2,
+      "content": "好像都得先问一句",
+      "music": 0.0
+    },
+    {
+      "from": 157.4,
+      "to": 158.58,
+      "sid": 88,
+      "location": 2,
+      "content": "这是AI吗",
+      "music": 0.0
+    },
+    {
+      "from": 158.58,
+      "to": 160.78,
+      "sid": 89,
+      "location": 2,
+      "content": "我们都开始不由自主的不再信任",
+      "music": 0.0
+    },
+    {
+      "from": 160.78,
+      "to": 164.499,
+      "sid": 90,
+      "location": 2,
+      "content": "互联网上的内容是那种非常底层的不信任",
+      "music": 0.0
+    },
+    {
+      "from": 164.499,
+      "to": 166.43,
+      "sid": 91,
+      "location": 2,
+      "content": "就是一个像素都不能信的那种",
+      "music": 0.0
+    },
+    {
+      "from": 166.43,
+      "to": 169.93,
+      "sid": 92,
+      "location": 2,
+      "content": "但恰恰好呢信任又是互联网上最大的杠杆",
+      "music": 0.0
+    },
+    {
+      "from": 169.93,
+      "to": 171.03,
+      "sid": 93,
+      "location": 2,
+      "content": "一边是作者",
+      "music": 0.0
+    },
+    {
+      "from": 171.03,
+      "to": 172.75,
+      "sid": 94,
+      "location": 2,
+      "content": "另一边是观众和情绪",
+      "music": 0.0
+    },
+    {
+      "from": 172.75,
+      "to": 174.03,
+      "sid": 95,
+      "location": 2,
+      "content": "大家能够平衡好了",
+      "music": 0.0
+    },
+    {
+      "from": 174.03,
+      "to": 175.16,
+      "sid": 96,
+      "location": 2,
+      "content": "大家都会很开心",
+      "music": 0.0
+    },
+    {
+      "from": 175.16,
+      "to": 177.74,
+      "sid": 97,
+      "location": 2,
+      "content": "你只有相信这是一个人认真拍的东西",
+      "music": 0.0
+    },
+    {
+      "from": 177.74,
+      "to": 178.78,
+      "sid": 98,
+      "location": 2,
+      "content": "你才会感动",
+      "music": 0.0
+    },
+    {
+      "from": 178.78,
+      "to": 181.72,
+      "sid": 99,
+      "location": 2,
+      "content": "你相信这是一个人花了几年研究出来的东西",
+      "music": 0.0
+    },
+    {
+      "from": 181.72,
+      "to": 183.06,
+      "sid": 100,
+      "location": 2,
+      "content": "你才会欣赏他",
+      "music": 0.0
+    },
+    {
+      "from": 183.06,
+      "to": 186.51,
+      "sid": 101,
+      "location": 2,
+      "content": "但如果现在我们脑子的第一情绪变成了疑问句",
+      "music": 0.0
+    },
+    {
+      "from": 186.51,
+      "to": 188.31,
+      "sid": 102,
+      "location": 2,
+      "content": "那有相当长的一段时间",
+      "music": 0.0
+    },
+    {
+      "from": 188.31,
+      "to": 190.01,
+      "sid": 103,
+      "location": 2,
+      "content": "我们是脱离作者的情绪的",
+      "music": 0.0
+    },
+    {
+      "from": 190.01,
+      "to": 191.07,
+      "sid": 104,
+      "location": 2,
+      "content": "我们在甄别",
+      "music": 0.0
+    },
+    {
+      "from": 191.07,
+      "to": 194.14,
+      "sid": 105,
+      "location": 2,
+      "content": "在怀疑这是一种被动的解构",
+      "music": 0.0
+    },
+    {
+      "from": 194.14,
+      "to": 196.14,
+      "sid": 106,
+      "location": 2,
+      "content": "以前互联网新人建立真的很快乐",
+      "music": 0.0
+    },
+    {
+      "from": 196.14,
+      "to": 198.02,
+      "sid": 107,
+      "location": 2,
+      "content": "但现在这个支点在不断的后移",
+      "music": 0.0
+    },
+    {
+      "from": 198.02,
+      "to": 200.82,
+      "sid": 108,
+      "location": 2,
+      "content": "不管是在你的内容上还是评论区和人交流",
+      "music": 0.0
+    },
+    {
+      "from": 200.82,
+      "to": 202.54,
+      "sid": 109,
+      "location": 2,
+      "content": "你都在怀疑他是不是人",
+      "music": 0.0
+    },
+    {
+      "from": 202.54,
+      "to": 204.78,
+      "sid": 110,
+      "location": 2,
+      "content": "就很多内容已经撬不动情绪了",
+      "music": 0.0
+    },
+    {
+      "from": 204.78,
+      "to": 205.78,
+      "sid": 111,
+      "location": 2,
+      "content": "而且更糟糕的是",
+      "music": 0.0
+    },
+    {
+      "from": 205.78,
+      "to": 207.56,
+      "sid": 112,
+      "location": 2,
+      "content": "这种变化不只是针对视频",
+      "music": 0.0
+    },
+    {
+      "from": 207.56,
+      "to": 209.69,
+      "sid": 113,
+      "location": 2,
+      "content": "你要发现图片文字",
+      "music": 0.14772726433367375
+    },
+    {
+      "from": 209.69,
+      "to": 212.27,
+      "sid": 114,
+      "location": 2,
+      "content": "各种形态的都在经历一样的事情",
+      "music": 0.0
+    },
+    {
+      "from": 212.27,
+      "to": 215.579,
+      "sid": 115,
+      "location": 2,
+      "content": "做东西最爽的其实是找到认可和知音",
+      "music": 0.0
+    },
+    {
+      "from": 215.579,
+      "to": 217.219,
+      "sid": 116,
+      "location": 2,
+      "content": "看到大家的互动和评论",
+      "music": 0.0
+    },
+    {
+      "from": 217.219,
+      "to": 218.91,
+      "sid": 117,
+      "location": 2,
+      "content": "这种人感是很重要的",
+      "music": 0.0
+    },
+    {
+      "from": 218.91,
+      "to": 222.77,
+      "sid": 118,
+      "location": 2,
+      "content": "可是如果评论里面充满了类似这是AI做的",
+      "music": 0.0
+    },
+    {
+      "from": 222.77,
+      "to": 224.87,
+      "sid": 119,
+      "location": 2,
+      "content": "为什么不标AI这样的评论",
+      "music": 0.0
+    },
+    {
+      "from": 224.87,
+      "to": 228.31,
+      "sid": 120,
+      "location": 2,
+      "content": "但如果这恰好是一个真的用心用手工",
+      "music": 0.0
+    },
+    {
+      "from": 228.31,
+      "to": 231.53,
+      "sid": 121,
+      "location": 2,
+      "content": "花了AI上千倍时间做了内容的创作者",
+      "music": 0.0
+    },
+    {
+      "from": 231.53,
+      "to": 233.64,
+      "sid": 122,
+      "location": 2,
+      "content": "本来期待能找到有共鸣的观众",
+      "music": 0.0
+    },
+    {
+      "from": 233.64,
+      "to": 235.26,
+      "sid": 123,
+      "location": 2,
+      "content": "看到这样的疑问句",
+      "music": 0.0
+    },
+    {
+      "from": 235.26,
+      "to": 236.79,
+      "sid": 124,
+      "location": 2,
+      "content": "你说不难受是假的",
+      "music": 0.0
+    },
+    {
+      "from": 236.79,
+      "to": 238.85,
+      "sid": 125,
+      "location": 2,
+      "content": "但这根本就不是观众的问题",
+      "music": 0.0
+    },
+    {
+      "from": 238.85,
+      "to": 240.35,
+      "sid": 126,
+      "location": 2,
+      "content": "只是因为AI太像人了",
+      "music": 0.0
+    },
+    {
+      "from": 240.35,
+      "to": 242.67,
+      "sid": 127,
+      "location": 2,
+      "content": "创作的正向循环正在被快速削弱",
+      "music": 0.0
+    },
+    {
+      "from": 242.67,
+      "to": 245.18,
+      "sid": 128,
+      "location": 2,
+      "content": "AI和真人的产效差距又太大",
+      "music": 0.0
+    },
+    {
+      "from": 245.18,
+      "to": 248.58,
+      "sid": 129,
+      "location": 2,
+      "content": "这对手工的作者就是有一点绝望的事情",
+      "music": 0.0
+    },
+    {
+      "from": 248.58,
+      "to": 251.079,
+      "sid": 130,
+      "location": 2,
+      "content": "尤其是现在的第二代模型",
+      "music": 0.0
+    },
+    {
+      "from": 251.079,
+      "to": 252.479,
+      "sid": 131,
+      "location": 2,
+      "content": "我不知道你有没有了解过",
+      "music": 0.0
+    },
+    {
+      "from": 252.479,
+      "to": 253.559,
+      "sid": 132,
+      "location": 2,
+      "content": "我是这么叫他的",
+      "music": 0.0
+    },
+    {
+      "from": 253.559,
+      "to": 256.519,
+      "sid": 133,
+      "location": 2,
+      "content": "他们开始渗透进入所有的软件里面了",
+      "music": 0.0
+    },
+    {
+      "from": 256.519,
+      "to": 258.47,
+      "sid": 134,
+      "location": 2,
+      "content": "传统的这些大的软件",
+      "music": 0.0
+    },
+    {
+      "from": 258.47,
+      "to": 261.44,
+      "sid": 135,
+      "location": 2,
+      "content": "反而变成了这些AI模型的插件",
+      "music": 0.0
+    },
+    {
+      "from": 261.44,
+      "to": 264.02,
+      "sid": 136,
+      "location": 2,
+      "content": "这使得AI把整个学习曲线给拆掉了",
+      "music": 0.0
+    },
+    {
+      "from": 264.02,
+      "to": 265.02,
+      "sid": 137,
+      "location": 2,
+      "content": "你不需要懂软件",
+      "music": 0.0
+    },
+    {
+      "from": 265.02,
+      "to": 266.06,
+      "sid": 138,
+      "location": 2,
+      "content": "你只要会说话",
+      "music": 0.0
+    },
+    {
+      "from": 266.06,
+      "to": 267.36,
+      "sid": 139,
+      "location": 2,
+      "content": "比如现在我对AI说",
+      "music": 0.0
+    },
+    {
+      "from": 267.36,
+      "to": 268.62,
+      "sid": 140,
+      "location": 2,
+      "content": "给我做这样一个东西",
+      "music": 0.0
+    },
+    {
+      "from": 268.62,
+      "to": 271.04,
+      "sid": 141,
+      "location": 2,
+      "content": "然后你看接下来这些过程",
+      "music": 0.0
+    },
+    {
+      "from": 271.04,
+      "to": 273.34,
+      "sid": 142,
+      "location": 2,
+      "content": "全部都是由他操纵我电脑完成的",
+      "music": 0.0
+    },
+    {
+      "from": 273.34,
+      "to": 274.32,
+      "sid": 143,
+      "location": 2,
+      "content": "我得强调一下",
+      "music": 0.0
+    },
+    {
+      "from": 274.32,
+      "to": 276.17,
+      "sid": 144,
+      "location": 2,
+      "content": "我一个事都没做",
+      "music": 0.0
+    },
+    {
+      "from": 276.17,
+      "to": 277.93,
+      "sid": 145,
+      "location": 2,
+      "content": "那如果AI自己会装软件",
+      "music": 0.0
+    },
+    {
+      "from": 277.93,
+      "to": 278.87,
+      "sid": 146,
+      "location": 2,
+      "content": "会操作软件",
+      "music": 0.0
+    },
+    {
+      "from": 278.87,
+      "to": 280.81,
+      "sid": 147,
+      "location": 2,
+      "content": "那我为什么还要学软件",
+      "music": 0.0
+    },
+    {
+      "from": 280.81,
+      "to": 283.17,
+      "sid": 148,
+      "location": 2,
+      "content": "那老实说这确实没什么问题",
+      "music": 0.0
+    },
+    {
+      "from": 283.17,
+      "to": 284.01,
+      "sid": 149,
+      "location": 2,
+      "content": "这也是好事啊",
+      "music": 0.0
+    },
+    {
+      "from": 284.01,
+      "to": 284.81,
+      "sid": 150,
+      "location": 2,
+      "content": "时代在进步",
+      "music": 0.0
+    },
+    {
+      "from": 284.81,
+      "to": 287.33,
+      "sid": 151,
+      "location": 2,
+      "content": "你可能会说TIM你们从业者就是想有壁垒",
+      "music": 0.0
+    },
+    {
+      "from": 287.33,
+      "to": 289.63,
+      "sid": 152,
+      "location": 2,
+      "content": "让你学的知识显得有价值",
+      "music": 0.0
+    },
+    {
+      "from": 289.63,
+      "to": 291.23,
+      "sid": 153,
+      "location": 2,
+      "content": "也可以这么理解吧",
+      "music": 0.0
+    },
+    {
+      "from": 291.23,
+      "to": 292.71,
+      "sid": 154,
+      "location": 2,
+      "content": "谁不希望自己的作品有价值",
+      "music": 0.0
+    },
+    {
+      "from": 292.71,
+      "to": 293.79,
+      "sid": 155,
+      "location": 2,
+      "content": "哪怕是AI生成的",
+      "music": 0.0
+    },
+    {
+      "from": 293.79,
+      "to": 294.49,
+      "sid": 156,
+      "location": 2,
+      "content": "你生的",
+      "music": 0.0
+    },
+    {
+      "from": 294.49,
+      "to": 297.01,
+      "sid": 157,
+      "location": 2,
+      "content": "你也会希望你生成的东西有价值",
+      "music": 0.0
+    },
+    {
+      "from": 297.01,
+      "to": 298.35,
+      "sid": 158,
+      "location": 2,
+      "content": "但我仔细想一想",
+      "music": 0.0
+    },
+    {
+      "from": 298.35,
+      "to": 301.87,
+      "sid": 159,
+      "location": 2,
+      "content": "如果我可以这么快速的获得一个软件的技能",
+      "music": 0.0
+    },
+    {
+      "from": 301.87,
+      "to": 303.09,
+      "sid": 160,
+      "location": 2,
+      "content": "别人不行吗",
+      "music": 0.0
+    },
+    {
+      "from": 303.09,
+      "to": 304.41,
+      "sid": 161,
+      "location": 2,
+      "content": "这就是很微妙的地方",
+      "music": 0.0
+    },
+    {
+      "from": 304.41,
+      "to": 307.54,
+      "sid": 162,
+      "location": 2,
+      "content": "一旦通用型AI在开始接管软件",
+      "music": 0.0
+    },
+    {
+      "from": 307.54,
+      "to": 309.1,
+      "sid": 163,
+      "location": 2,
+      "content": "就是各行各业的软件",
+      "music": 0.0
+    },
+    {
+      "from": 309.1,
+      "to": 310.46,
+      "sid": 164,
+      "location": 2,
+      "content": "它会改变一件事",
+      "music": 0.0
+    },
+    {
+      "from": 310.46,
+      "to": 313.55,
+      "sid": 165,
+      "location": 2,
+      "content": "就是我们所有人未来都会更质疑每一个作品",
+      "music": 0.0
+    },
+    {
+      "from": 313.55,
+      "to": 316.61,
+      "sid": 166,
+      "location": 2,
+      "content": "因为一个底层的点被动了可复制性",
+      "music": 0.0
+    },
+    {
+      "from": 316.61,
+      "to": 318.17,
+      "sid": 167,
+      "location": 2,
+      "content": "以前一个作品做得好",
+      "music": 0.0
+    },
+    {
+      "from": 318.17,
+      "to": 320.28,
+      "sid": 168,
+      "location": 2,
+      "content": "别人最多只能慢慢手工的模仿",
+      "music": 0.0
+    },
+    {
+      "from": 320.28,
+      "to": 321.8,
+      "sid": 169,
+      "location": 2,
+      "content": "但现在可以这样操作",
+      "music": 0.0
+    },
+    {
+      "from": 321.8,
+      "to": 322.98,
+      "sid": 170,
+      "location": 2,
+      "content": "把这个火的作品",
+      "music": 0.0
+    },
+    {
+      "from": 322.98,
+      "to": 325.1,
+      "sid": 171,
+      "location": 2,
+      "content": "不管是真人做的还是AI做的",
+      "music": 0.0
+    },
+    {
+      "from": 325.1,
+      "to": 325.97,
+      "sid": 172,
+      "location": 2,
+      "content": "交给AI",
+      "music": 0.0
+    },
+    {
+      "from": 325.97,
+      "to": 327.05,
+      "sid": 173,
+      "location": 2,
+      "content": "然后我们和他说",
+      "music": 0.0
+    },
+    {
+      "from": 327.05,
+      "to": 328.75,
+      "sid": 174,
+      "location": 2,
+      "content": "帮我反推提示词",
+      "music": 0.0
+    },
+    {
+      "from": 328.75,
+      "to": 330.19,
+      "sid": 175,
+      "location": 2,
+      "content": "然后一分钟之后",
+      "music": 0.0
+    },
+    {
+      "from": 330.19,
+      "to": 333.07,
+      "sid": 176,
+      "location": 2,
+      "content": "你的作品就被拆解成了文字和提示词",
+      "music": 0.0
+    },
+    {
+      "from": 333.07,
+      "to": 336.81,
+      "sid": 177,
+      "location": 2,
+      "content": "然后这时候你说帮我生成一个近似",
+      "music": 0.0
+    },
+    {
+      "from": 336.81,
+      "to": 339.0,
+      "sid": 178,
+      "location": 2,
+      "content": "但又不同的作品就出现了",
+      "music": 0.0
+    },
+    {
+      "from": 339.0,
+      "to": 339.76,
+      "sid": 179,
+      "location": 2,
+      "content": "这也就是说",
+      "music": 0.0
+    },
+    {
+      "from": 339.76,
+      "to": 341.68,
+      "sid": 180,
+      "location": 2,
+      "content": "一个人投入精力制作的原创内容",
+      "music": 0.0
+    },
+    {
+      "from": 341.68,
+      "to": 345.15,
+      "sid": 181,
+      "location": 2,
+      "content": "可以快速被一个智能体所理解提取并且使用",
+      "music": 0.0
+    },
+    {
+      "from": 345.15,
+      "to": 347.43,
+      "sid": 182,
+      "location": 2,
+      "content": "然后再被上万个营销号分",
+      "music": 0.0
+    },
+    {
+      "from": 347.43,
+      "to": 349.56,
+      "sid": 183,
+      "location": 2,
+      "content": "身出无数个近似的作品",
+      "music": 0.0
+    },
+    {
+      "from": 349.56,
+      "to": 352.78,
+      "sid": 184,
+      "location": 2,
+      "content": "那原作真的能够抢到应有的关注吗",
+      "music": 0.0
+    },
+    {
+      "from": 352.78,
+      "to": 353.86,
+      "sid": 185,
+      "location": 2,
+      "content": "不仅是视频哦",
+      "music": 0.0
+    },
+    {
+      "from": 353.86,
+      "to": 355.08,
+      "sid": 186,
+      "location": 2,
+      "content": "建筑呃",
+      "music": 0.2857142565597532
+    },
+    {
+      "from": 355.08,
+      "to": 357.77,
+      "sid": 187,
+      "location": 2,
+      "content": "文献任何东西都会遇到这样的状态",
+      "music": 0.12605041487183632
+    },
+    {
+      "from": 357.77,
+      "to": 360.56,
+      "sid": 188,
+      "location": 2,
+      "content": "那如果一个已经看过AI复制品的观众",
+      "music": 0.0
+    },
+    {
+      "from": 360.56,
+      "to": 362.8,
+      "sid": 189,
+      "location": 2,
+      "content": "在终于刷到这个原创内容的时候",
+      "music": 0.0
+    },
+    {
+      "from": 362.8,
+      "to": 366.72,
+      "sid": 190,
+      "location": 2,
+      "content": "是不是也会默认打上AI生成这个标签呢",
+      "music": 0.0
+    },
+    {
+      "from": 366.72,
+      "to": 368.8,
+      "sid": 191,
+      "location": 2,
+      "content": "这会引申出更深的一个问题",
+      "music": 0.0
+    },
+    {
+      "from": 368.8,
+      "to": 371.0,
+      "sid": 192,
+      "location": 2,
+      "content": "请问这个AI反推出来的作品",
+      "music": 0.0
+    },
+    {
+      "from": 371.0,
+      "to": 372.68,
+      "sid": 193,
+      "location": 2,
+      "content": "确实是由这个人操作的",
+      "music": 0.0
+    },
+    {
+      "from": 372.68,
+      "to": 375.6,
+      "sid": 194,
+      "location": 2,
+      "content": "这个作品的所属权真的属于这个作者吗",
+      "music": 0.0
+    },
+    {
+      "from": 375.6,
+      "to": 376.82,
+      "sid": 195,
+      "location": 2,
+      "content": "这是原创吗",
+      "music": 0.0
+    },
+    {
+      "from": 376.82,
+      "to": 378.5,
+      "sid": 196,
+      "location": 2,
+      "content": "呃我个人感觉",
+      "music": 0.0
+    },
+    {
+      "from": 378.5,
+      "to": 380.9,
+      "sid": 197,
+      "location": 2,
+      "content": "未来很多传统意义上的原创版权",
+      "music": 0.0
+    },
+    {
+      "from": 380.9,
+      "to": 382.46,
+      "sid": 198,
+      "location": 2,
+      "content": "会被重新的定义",
+      "music": 0.0
+    },
+    {
+      "from": 382.46,
+      "to": 383.9,
+      "sid": 199,
+      "location": 2,
+      "content": "有一种可能性啊",
+      "music": 0.0
+    },
+    {
+      "from": 383.9,
+      "to": 388.06,
+      "sid": 200,
+      "location": 2,
+      "content": "我觉得未来很有可能不存在原创和版权的概念",
+      "music": 0.0
+    },
+    {
+      "from": 388.06,
+      "to": 390.1,
+      "sid": 201,
+      "location": 2,
+      "content": "只有肖像权和名誉权",
+      "music": 0.0
+    },
+    {
+      "from": 392.84,
+      "to": 394.14,
+      "sid": 202,
+      "location": 2,
+      "content": "你会发现太难了",
+      "music": 0.0
+    },
+    {
+      "from": 394.14,
+      "to": 396.13,
+      "sid": 203,
+      "location": 2,
+      "content": "整个生产逻辑都已经变了",
+      "music": 0.0
+    },
+    {
+      "from": 396.13,
+      "to": 400.47,
+      "sid": 204,
+      "location": 2,
+      "content": "就以前创作的本质是人和人经历产生的差异",
+      "music": 0.0
+    },
+    {
+      "from": 400.47,
+      "to": 403.06,
+      "sid": 205,
+      "location": 2,
+      "content": "现在AI正在快速抹平这种差别",
+      "music": 0.0
+    },
+    {
+      "from": 403.06,
+      "to": 404.14,
+      "sid": 206,
+      "location": 2,
+      "content": "那该怎么办呢",
+      "music": 0.0
+    },
+    {
+      "from": 404.14,
+      "to": 406.11,
+      "sid": 207,
+      "location": 2,
+      "content": "啊答案是我不知道啊",
+      "music": 0.0
+    },
+    {
+      "from": 406.11,
+      "to": 407.69,
+      "sid": 208,
+      "location": 2,
+      "content": "所以我做这个视频来和你讨论",
+      "music": 0.0
+    },
+    {
+      "from": 407.69,
+      "to": 409.11,
+      "sid": 209,
+      "location": 2,
+      "content": "国家其实响应很快的",
+      "music": 0.0
+    },
+    {
+      "from": 409.11,
+      "to": 410.39,
+      "sid": 210,
+      "location": 2,
+      "content": "已经推出了很多条例",
+      "music": 0.0
+    },
+    {
+      "from": 410.39,
+      "to": 411.55,
+      "sid": 211,
+      "location": 2,
+      "content": "这是绝对的好事",
+      "music": 0.0
+    },
+    {
+      "from": 411.55,
+      "to": 412.39,
+      "sid": 212,
+      "location": 2,
+      "content": "比如标注",
+      "music": 0.0
+    },
+    {
+      "from": 412.39,
+      "to": 413.48,
+      "sid": 213,
+      "location": 2,
+      "content": "比如平台监管",
+      "music": 0.0
+    },
+    {
+      "from": 413.48,
+      "to": 415.48,
+      "sid": 214,
+      "location": 2,
+      "content": "只能说AI现在有点太离谱了",
+      "music": 0.0
+    },
+    {
+      "from": 415.48,
+      "to": 417.679,
+      "sid": 215,
+      "location": 2,
+      "content": "所以内容信任这件事比较棘手",
+      "music": 0.0
+    },
+    {
+      "from": 417.679,
+      "to": 419.359,
+      "sid": 216,
+      "location": 2,
+      "content": "我很好奇你的想法",
+      "music": 0.0
+    },
+    {
+      "from": 419.359,
+      "to": 421.979,
+      "sid": 217,
+      "location": 2,
+      "content": "这个互联网内容信任危机怎么办",
+      "music": 0.0
+    },
+    {
+      "from": 421.979,
+      "to": 425.37,
+      "sid": 218,
+      "location": 2,
+      "content": "任何作品都可以被AI快速拆解重组",
+      "music": 0.0
+    },
+    {
+      "from": 425.37,
+      "to": 426.69,
+      "sid": 219,
+      "location": 2,
+      "content": "让人分不出真假",
+      "music": 0.0
+    },
+    {
+      "from": 426.69,
+      "to": 428.31,
+      "sid": 220,
+      "location": 2,
+      "content": "只能留下评论",
+      "music": 0.0
+    },
+    {
+      "from": 428.31,
+      "to": 431.52,
+      "sid": 221,
+      "location": 2,
+      "content": "这是AI am的时代好像已经来了",
+      "music": 0.0
+    }
+  ]
+}

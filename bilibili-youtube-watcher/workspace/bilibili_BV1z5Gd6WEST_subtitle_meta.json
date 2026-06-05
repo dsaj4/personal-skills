@@ -1,0 +1,35 @@
+[
+  {
+    "api": "https://api.bilibili.com/x/player/v2?bvid=BV1z5Gd6WEST&cid=38600049754",
+    "subtitles": [
+      {
+        "id": 2026243655056035000,
+        "lan": "ai-zh",
+        "lan_doc": "中文",
+        "is_lock": false,
+        "subtitle_url": "",
+        "type": 1,
+        "id_str": "2026243655056035072",
+        "ai_type": 0,
+        "ai_status": 2
+      }
+    ]
+  },
+  {
+    "api": "https://api.bilibili.com/x/player/wbi/v2?bvid=BV1z5Gd6WEST&cid=38600049754",
+    "subtitles": [
+      {
+        "id": 2026243655056035000,
+        "lan": "ai-zh",
+        "lan_doc": "中文",
+        "is_lock": false,
+        "subtitle_url": "//aisubtitle.hdslb.com/bfs/ai_subtitle/prod/1166342493368763860004975470b75ef8c9b706445b6bb7768bab45c0?auth_key=1779799495-b2c499c8573545eea888480f059010cb-0-a08488c65c0f9edcd8484fdf9e2cdc3b",
+        "subtitle_url_v2": "//subtitle.bilibili.com/%01%1B%5C=_%04%12%12%049f%2F%07H%08%29~%16$5%0D.%0B%0AL%03%2C%01%1A%00M:%1Ce%00%0F%1FF%03%003%1A6%17%0A%25U%14%16Q%16%2CI%16o%16G%5E%0BBiCO%5CV%5DQ%12DsTf%5D@%13zVP%5B%5CV%5E%5C%0Bt@%1B%2A%19%1BJ%1CQn%10Ft%12%14%5E_%13jFM%5D%07%0F%05%1EF&W?auth_key=1779799495-b2c499c8573545eea888480f059010cb-0-a08488c65c0f9edcd8484fdf9e2cdc3b",
+        "type": 1,
+        "id_str": "2026243655056035072",
+        "ai_type": 0,
+        "ai_status": 2
+      }
+    ]
+  }
+]

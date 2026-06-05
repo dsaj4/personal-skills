@@ -1,0 +1,4 @@
+interface:
+  display_name: "Learning New Domains"
+  short_description: "Build structured learning paths for unfamiliar fields."
+  default_prompt: "Use $learning-new-domains to help me learn a new field from zero with checkpoints and practice."

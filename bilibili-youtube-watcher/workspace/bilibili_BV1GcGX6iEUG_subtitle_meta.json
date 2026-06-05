@@ -1,0 +1,41 @@
+[
+  {
+    "api": "https://api.bilibili.com/x/player/v2?bvid=BV1GcGX6iEUG&cid=38661914655",
+    "code": 0,
+    "message": "OK",
+    "login_mid": 289842886,
+    "subtitles": [
+      {
+        "id": 2028156064188531000,
+        "lan": "ai-zh",
+        "lan_doc": "中文",
+        "is_lock": false,
+        "subtitle_url": "//aisubtitle.hdslb.com/bfs/ai_subtitle/prod/11664918105358538661914655c3c7a625f390d8724b0b267a810e7949?auth_key=1780033483-6dd543f3178545f69db1031e4788ccf8-0-5c469265b5bdc5d4f2d9a6b8f551ff78",
+        "type": 1,
+        "id_str": "2028156064188530944",
+        "ai_type": 0,
+        "ai_status": 2
+      }
+    ]
+  },
+  {
+    "api": "https://api.bilibili.com/x/player/wbi/v2?bvid=BV1GcGX6iEUG&cid=38661914655",
+    "code": 0,
+    "message": "OK",
+    "login_mid": 289842886,
+    "subtitles": [
+      {
+        "id": 2028156064188531000,
+        "lan": "ai-zh",
+        "lan_doc": "中文",
+        "is_lock": false,
+        "subtitle_url": "//aisubtitle.hdslb.com/bfs/ai_subtitle/prod/11664918105358538661914655c3c7a625f390d8724b0b267a810e7949?auth_key=1780033484-a21ec38ad1494c4d8cb52b5ad0364270-0-6cf5fd37a2646a2e9f420c26d0b23e77",
+        "subtitle_url_v2": "//subtitle.bilibili.com/S%13%1BP.%1D%28%29X%2CR%5Ej%1F%25w%0E%02H%5EHO4%14%7B4%08K@%3C%7B%00M%0B%0A%1AM%08%056N6$%0C0&%02%1E%01%09%0E%1A2V~%15C%5E%12JXSAX%0A%7D%1BQYu%17VTXUXV_Y%5C%5Ep%25O8d%5CNHJEE2Ax%16A%0A%16%11%5B%5DG%09%07%7F%1E%0C%5B%7F%1BY?auth_key=1780033484-a21ec38ad1494c4d8cb52b5ad0364270-0-6cf5fd37a2646a2e9f420c26d0b23e77",
+        "type": 1,
+        "id_str": "2028156064188530944",
+        "ai_type": 0,
+        "ai_status": 2
+      }
+    ]
+  }
+]

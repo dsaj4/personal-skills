@@ -1,0 +1,4 @@
+interface:
+  display_name: "Beginner Code Logic Reader"
+  short_description: "Explain repos and code logic for beginners"
+  default_prompt: "Use $beginner-code-logic-reader to explain this repo, module, or code path in plain language."

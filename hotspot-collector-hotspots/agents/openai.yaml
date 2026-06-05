@@ -1,0 +1,4 @@
+interface:
+  display_name: "Hotspot Collector Hotspots"
+  short_description: "Collect public hotspot sources."
+  default_prompt: "Collect, inspect, or extend Hotspot Collector hotspot sources."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "NBti Image Prompt Enhancer"
+  short_description: "Enhance NBti image briefs and prompts for review."
+  default_prompt: "Use $nbti-image-prompt-enhancer to turn this NBti asset idea into a review-ready image prompt."

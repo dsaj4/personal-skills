@@ -1,0 +1,1724 @@
+{
+  "font_size": 0.4,
+  "font_color": "#FFFFFF",
+  "background_alpha": 0.5,
+  "background_color": "#9C27B0",
+  "Stroke": "none",
+  "type": "AIsubtitle",
+  "lang": "zh",
+  "version": "v1.7.0.4",
+  "body": [
+    {
+      "from": 1.04,
+      "to": 2.4,
+      "sid": 1,
+      "location": 2,
+      "content": "哈喽大家好呃",
+      "music": 0.0
+    },
+    {
+      "from": 2.4,
+      "to": 6.3,
+      "sid": 2,
+      "location": 2,
+      "content": "我这边啊想介绍一下自己做的一个项目",
+      "music": 0.0
+    },
+    {
+      "from": 6.3,
+      "to": 10.15,
+      "sid": 3,
+      "location": 2,
+      "content": "那这个项目呢其实在我自己个人的学习中啊",
+      "music": 0.0
+    },
+    {
+      "from": 10.15,
+      "to": 11.99,
+      "sid": 4,
+      "location": 2,
+      "content": "对我有很大的帮助",
+      "music": 0.0
+    },
+    {
+      "from": 11.99,
+      "to": 15.24,
+      "sid": 5,
+      "location": 2,
+      "content": "那呃做这个项目的灵感来源",
+      "music": 0.0
+    },
+    {
+      "from": 15.24,
+      "to": 17.24,
+      "sid": 6,
+      "location": 2,
+      "content": "其实来源于这位up主的视频",
+      "music": 0.0
+    },
+    {
+      "from": 17.24,
+      "to": 20.71,
+      "sid": 7,
+      "location": 2,
+      "content": "那我啊总结一下其中比较两个重要的点",
+      "music": 0.0
+    },
+    {
+      "from": 20.71,
+      "to": 22.95,
+      "sid": 8,
+      "location": 2,
+      "content": "第一个是在学习过程中",
+      "music": 0.0
+    },
+    {
+      "from": 22.95,
+      "to": 25.43,
+      "sid": 9,
+      "location": 2,
+      "content": "我们是应该以问题导向为主",
+      "music": 0.0
+    },
+    {
+      "from": 25.43,
+      "to": 26.99,
+      "sid": 10,
+      "location": 2,
+      "content": "第二个是在学习的过程中",
+      "music": 0.0
+    },
+    {
+      "from": 26.99,
+      "to": 31.02,
+      "sid": 11,
+      "location": 2,
+      "content": "我们应该有一张比较清晰的认知地图呃",
+      "music": 0.0
+    },
+    {
+      "from": 31.02,
+      "to": 31.8,
+      "sid": 12,
+      "location": 2,
+      "content": "除此之外呢",
+      "music": 0.0
+    },
+    {
+      "from": 31.8,
+      "to": 34.2,
+      "sid": 13,
+      "location": 2,
+      "content": "这位up主在视频中还讲了一些",
+      "music": 0.0
+    },
+    {
+      "from": 34.2,
+      "to": 36.5,
+      "sid": 14,
+      "location": 2,
+      "content": "元认知的一些机制",
+      "music": 0.0
+    },
+    {
+      "from": 36.5,
+      "to": 39.16,
+      "sid": 15,
+      "location": 2,
+      "content": "嗯也就是说我们在学习的过程中",
+      "music": 0.0
+    },
+    {
+      "from": 39.16,
+      "to": 41.16,
+      "sid": 16,
+      "location": 2,
+      "content": "如何去观察自己的学习状态",
+      "music": 0.0
+    },
+    {
+      "from": 41.16,
+      "to": 42.86,
+      "sid": 17,
+      "location": 2,
+      "content": "其实是一个比较重要的能力",
+      "music": 0.0
+    },
+    {
+      "from": 42.86,
+      "to": 47.24,
+      "sid": 18,
+      "location": 2,
+      "content": "那当然啊我把所有的这些东西都外包给了AI",
+      "music": 0.0
+    },
+    {
+      "from": 47.24,
+      "to": 49.6,
+      "sid": 19,
+      "location": 2,
+      "content": "也就是说我希望我在学习的过程中",
+      "music": 0.0
+    },
+    {
+      "from": 49.6,
+      "to": 54.74,
+      "sid": 20,
+      "location": 2,
+      "content": "我把更多的脑力分配给啊去理解知识点",
+      "music": 0.0
+    },
+    {
+      "from": 54.74,
+      "to": 58.64,
+      "sid": 21,
+      "location": 2,
+      "content": "而不是在于去决策我需要去哪学哪一个知识点",
+      "music": 0.0
+    },
+    {
+      "from": 58.64,
+      "to": 62.27,
+      "sid": 22,
+      "location": 2,
+      "content": "或者说嗯我现在还是否需要去深入的",
+      "music": 0.0
+    },
+    {
+      "from": 62.27,
+      "to": 63.91,
+      "sid": 23,
+      "location": 2,
+      "content": "再学一个知识点等等",
+      "music": 0.0
+    },
+    {
+      "from": 63.91,
+      "to": 66.51,
+      "sid": 24,
+      "location": 2,
+      "content": "那等于说我把这一套全部外包给AI",
+      "music": 0.0
+    },
+    {
+      "from": 66.51,
+      "to": 67.66,
+      "sid": 25,
+      "location": 2,
+      "content": "帮我去做决策",
+      "music": 0.0
+    },
+    {
+      "from": 67.66,
+      "to": 69.48,
+      "sid": 26,
+      "location": 2,
+      "content": "所以我做了这么一套系统",
+      "music": 0.0
+    },
+    {
+      "from": 69.48,
+      "to": 73.73,
+      "sid": 27,
+      "location": 2,
+      "content": "那首先呃举个例子呃",
+      "music": 0.0
+    },
+    {
+      "from": 73.73,
+      "to": 76.79,
+      "sid": 28,
+      "location": 2,
+      "content": "假如我现在想学习react技术呃",
+      "music": 0.0
+    },
+    {
+      "from": 76.79,
+      "to": 80.38,
+      "sid": 29,
+      "location": 2,
+      "content": "来给我现在的这一套系统再继续优化和升级",
+      "music": 0.0
+    },
+    {
+      "from": 80.38,
+      "to": 82.08,
+      "sid": 30,
+      "location": 2,
+      "content": "我希望学习rap技术后",
+      "music": 0.0
+    },
+    {
+      "from": 82.08,
+      "to": 83.7,
+      "sid": 31,
+      "location": 2,
+      "content": "那把自己的这套系统",
+      "music": 0.0
+    },
+    {
+      "from": 83.7,
+      "to": 85.92,
+      "sid": 32,
+      "location": 2,
+      "content": "做成一套AI的知识管理系统",
+      "music": 0.0
+    },
+    {
+      "from": 85.92,
+      "to": 88.37,
+      "sid": 33,
+      "location": 2,
+      "content": "也就是说不仅仅能够带领我",
+      "music": 0.0
+    },
+    {
+      "from": 88.37,
+      "to": 89.65,
+      "sid": 34,
+      "location": 2,
+      "content": "或者说帮助我去学习",
+      "music": 0.0
+    },
+    {
+      "from": 89.65,
+      "to": 94.24,
+      "sid": 35,
+      "location": 2,
+      "content": "我还希望他能够嗯去让我以后能够快速的检索",
+      "music": 0.0
+    },
+    {
+      "from": 94.24,
+      "to": 96.26,
+      "sid": 36,
+      "location": 2,
+      "content": "我学习过的知识点和领域",
+      "music": 0.0
+    },
+    {
+      "from": 96.26,
+      "to": 100.02,
+      "sid": 37,
+      "location": 2,
+      "content": "OK那现在直接开始演示嗯",
+      "music": 0.0
+    },
+    {
+      "from": 100.38,
+      "to": 105.04,
+      "sid": 38,
+      "location": 2,
+      "content": "整个设计的话还是嗯跟拆GBT的风格比较像",
+      "music": 0.0
+    },
+    {
+      "from": 105.04,
+      "to": 108.1,
+      "sid": 39,
+      "location": 2,
+      "content": "那左侧的话我是做成主对话区",
+      "music": 0.0
+    },
+    {
+      "from": 108.1,
+      "to": 112.06,
+      "sid": 40,
+      "location": 2,
+      "content": "右侧是一个生长知识树的区域呃",
+      "music": 0.0
+    },
+    {
+      "from": 112.06,
+      "to": 113.16,
+      "sid": 41,
+      "location": 2,
+      "content": "可视化区域",
+      "music": 0.0
+    },
+    {
+      "from": 113.16,
+      "to": 116.13,
+      "sid": 42,
+      "location": 2,
+      "content": "也就是说生成这个知识地图嗯",
+      "music": 0.0
+    },
+    {
+      "from": 116.365,
+      "to": 120.55,
+      "sid": 43,
+      "location": 2,
+      "content": "假如我现在就是想去了解这么一个学习领域",
+      "music": 0.0
+    },
+    {
+      "from": 120.55,
+      "to": 122.65,
+      "sid": 44,
+      "location": 2,
+      "content": "那对我个人来说",
+      "music": 0.0
+    },
+    {
+      "from": 122.65,
+      "to": 125.55,
+      "sid": 45,
+      "location": 2,
+      "content": "我认为学习比较重要的一个点在于",
+      "music": 0.0
+    },
+    {
+      "from": 125.55,
+      "to": 129.1,
+      "sid": 46,
+      "location": 2,
+      "content": "需要有一个明确的目标以及要学到的深度",
+      "music": 0.0
+    },
+    {
+      "from": 129.1,
+      "to": 131.12,
+      "sid": 47,
+      "location": 2,
+      "content": "那在这个基础上呃",
+      "music": 0.0
+    },
+    {
+      "from": 131.12,
+      "to": 135.32,
+      "sid": 48,
+      "location": 2,
+      "content": "AI会帮你去规划你要学到多深的知识点嗯",
+      "music": 0.0
+    },
+    {
+      "from": 136.3,
+      "to": 138.1,
+      "sid": 49,
+      "location": 2,
+      "content": "额所以在学习之前",
+      "music": 0.0
+    },
+    {
+      "from": 138.1,
+      "to": 140.1,
+      "sid": 50,
+      "location": 2,
+      "content": "最重要的就是先回答两个问题",
+      "music": 0.0
+    },
+    {
+      "from": 140.1,
+      "to": 141.3,
+      "sid": 51,
+      "location": 2,
+      "content": "第一个你要学什么",
+      "music": 0.0
+    },
+    {
+      "from": 141.3,
+      "to": 143.079,
+      "sid": 52,
+      "location": 2,
+      "content": "第二个是目的是什么",
+      "music": 0.0
+    },
+    {
+      "from": 143.079,
+      "to": 144.399,
+      "sid": 53,
+      "location": 2,
+      "content": "那在这个情况下",
+      "music": 0.0
+    },
+    {
+      "from": 144.399,
+      "to": 147.04,
+      "sid": 54,
+      "location": 2,
+      "content": "AI会给到一份合适的问卷",
+      "music": 0.0
+    },
+    {
+      "from": 147.04,
+      "to": 149.46,
+      "sid": 55,
+      "location": 2,
+      "content": "来校准我们的学习流程",
+      "music": 0.0
+    },
+    {
+      "from": 149.46,
+      "to": 150.9,
+      "sid": 56,
+      "location": 2,
+      "content": "以及涉及到知识点",
+      "music": 0.0
+    },
+    {
+      "from": 150.9,
+      "to": 154.92,
+      "sid": 57,
+      "location": 2,
+      "content": "假如我现在现在啊可以进行选择",
+      "music": 0.0
+    },
+    {
+      "from": 156.13,
+      "to": 157.87,
+      "sid": 58,
+      "location": 2,
+      "content": "啊我只只了解概念",
+      "music": 0.0
+    },
+    {
+      "from": 157.87,
+      "to": 162.99,
+      "sid": 59,
+      "location": 2,
+      "content": "假如说那最优先考虑rap设计的选择额",
+      "music": 0.0
+    },
+    {
+      "from": 162.99,
+      "to": 165.01,
+      "sid": 60,
+      "location": 2,
+      "content": "那这边我不清楚呃",
+      "music": 0.0
+    },
+    {
+      "from": 165.01,
+      "to": 168.07,
+      "sid": 61,
+      "location": 2,
+      "content": "与app知识库管理系统的关系是",
+      "music": 0.0
+    },
+    {
+      "from": 168.07,
+      "to": 176.81,
+      "sid": 62,
+      "location": 2,
+      "content": "比如说我是嗯啊好奇想学习",
+      "music": 0.0
+    },
+    {
+      "from": 178.82,
+      "to": 180.38,
+      "sid": 63,
+      "location": 2,
+      "content": "啊对哪一个最熟练",
+      "music": 0.0
+    },
+    {
+      "from": 180.38,
+      "to": 182.84,
+      "sid": 64,
+      "location": 2,
+      "content": "假如说我对long chain这个框架比较熟悉",
+      "music": 0.0
+    },
+    {
+      "from": 182.84,
+      "to": 187.45,
+      "sid": 65,
+      "location": 2,
+      "content": "那基于这些东西来让AI生成一份知识地图",
+      "music": 0.0
+    },
+    {
+      "from": 187.45,
+      "to": 190.73,
+      "sid": 66,
+      "location": 2,
+      "content": "那知识地图有几个主卡片",
+      "music": 0.0
+    },
+    {
+      "from": 190.73,
+      "to": 194.33,
+      "sid": 67,
+      "location": 2,
+      "content": "主知识卡片需要我们去学习",
+      "music": 0.0
+    },
+    {
+      "from": 196.6,
+      "to": 199.68,
+      "sid": 68,
+      "location": 2,
+      "content": "那么AI会给到一些涉及到的知识点",
+      "music": 0.0
+    },
+    {
+      "from": 199.68,
+      "to": 201.96,
+      "sid": 69,
+      "location": 2,
+      "content": "假如这些我都需要去学",
+      "music": 0.0
+    },
+    {
+      "from": 201.96,
+      "to": 204.2,
+      "sid": 70,
+      "location": 2,
+      "content": "然后就最终确认生成",
+      "music": 0.0
+    },
+    {
+      "from": 204.2,
+      "to": 205.38,
+      "sid": 71,
+      "location": 2,
+      "content": "确认生成之后",
+      "music": 0.0
+    },
+    {
+      "from": 205.38,
+      "to": 208.579,
+      "sid": 72,
+      "location": 2,
+      "content": "AI会帮我自动生成这个思维导图",
+      "music": 0.0
+    },
+    {
+      "from": 208.579,
+      "to": 211.819,
+      "sid": 73,
+      "location": 2,
+      "content": "每一个主要的知识点的卡片",
+      "music": 0.0
+    },
+    {
+      "from": 211.819,
+      "to": 216.31,
+      "sid": 74,
+      "location": 2,
+      "content": "他会去帮我拆分成各个细分的领域啊",
+      "music": 0.0
+    },
+    {
+      "from": 216.31,
+      "to": 218.51,
+      "sid": 75,
+      "location": 2,
+      "content": "现在是在拆分的过程中",
+      "music": 0.0
+    },
+    {
+      "from": 231.98,
+      "to": 234.62,
+      "sid": 76,
+      "location": 2,
+      "content": "OK那其实在这一步之后",
+      "music": 0.0
+    },
+    {
+      "from": 234.62,
+      "to": 236.58,
+      "sid": 77,
+      "location": 2,
+      "content": "我们就得到了整个知识地图",
+      "music": 0.0
+    },
+    {
+      "from": 236.58,
+      "to": 239.63,
+      "sid": 78,
+      "location": 2,
+      "content": "也就是说我需要去学哪些内容啊",
+      "music": 0.0
+    },
+    {
+      "from": 239.63,
+      "to": 242.65,
+      "sid": 79,
+      "location": 2,
+      "content": "以及他的先后顺序是怎么样的",
+      "music": 0.0
+    },
+    {
+      "from": 243.37,
+      "to": 247.329,
+      "sid": 80,
+      "location": 2,
+      "content": "OK假如说我现在想学react的定义与动机",
+      "music": 0.0
+    },
+    {
+      "from": 247.329,
+      "to": 249.129,
+      "sid": 81,
+      "location": 2,
+      "content": "直接点击这些卡片之后",
+      "music": 0.0
+    },
+    {
+      "from": 249.129,
+      "to": 249.769,
+      "sid": 82,
+      "location": 2,
+      "content": "右侧呃",
+      "music": 0.0
+    },
+    {
+      "from": 249.769,
+      "to": 252.789,
+      "sid": 83,
+      "location": 2,
+      "content": "左侧会把啊我设计好的prompt",
+      "music": 0.0
+    },
+    {
+      "from": 252.789,
+      "to": 255.79,
+      "sid": 84,
+      "location": 2,
+      "content": "以及这个卡片相关的知识啊",
+      "music": 0.0
+    },
+    {
+      "from": 255.79,
+      "to": 257.15,
+      "sid": 85,
+      "location": 2,
+      "content": "发给AIAI",
+      "music": 0.0
+    },
+    {
+      "from": 257.15,
+      "to": 260.1,
+      "sid": 86,
+      "location": 2,
+      "content": "再去用这个联网搜索啊",
+      "music": 0.0
+    },
+    {
+      "from": 260.1,
+      "to": 264.38,
+      "sid": 87,
+      "location": 2,
+      "content": "结合一些啊科研的文章以及麦肯锡",
+      "music": 0.0
+    },
+    {
+      "from": 264.38,
+      "to": 267.2,
+      "sid": 88,
+      "location": 2,
+      "content": "麦肯锡这种咨询报告等等嗯",
+      "music": 0.0
+    },
+    {
+      "from": 267.2,
+      "to": 270.25,
+      "sid": 89,
+      "location": 2,
+      "content": "来输出高质量的回答给到我",
+      "music": 0.0
+    },
+    {
+      "from": 270.77,
+      "to": 271.81,
+      "sid": 90,
+      "location": 2,
+      "content": "在这里提一嘴",
+      "music": 0.0
+    },
+    {
+      "from": 271.81,
+      "to": 274.47,
+      "sid": 91,
+      "location": 2,
+      "content": "我这边做了一个联网搜索的功能啊",
+      "music": 0.0
+    },
+    {
+      "from": 274.47,
+      "to": 279.01,
+      "sid": 92,
+      "location": 2,
+      "content": "用的是GITHUB上面一个比较火的开源项目any search",
+      "music": 0.0
+    },
+    {
+      "from": 279.01,
+      "to": 281.13,
+      "sid": 93,
+      "location": 2,
+      "content": "那这个项目的话非常推荐",
+      "music": 0.0
+    },
+    {
+      "from": 281.13,
+      "to": 284.53,
+      "sid": 94,
+      "location": 2,
+      "content": "因为每天有1000次的免费API调用",
+      "music": 0.0
+    },
+    {
+      "from": 284.53,
+      "to": 287.41,
+      "sid": 95,
+      "location": 2,
+      "content": "并且搜索的质量还是比较高",
+      "music": 0.0
+    },
+    {
+      "from": 289.14,
+      "to": 291.18,
+      "sid": 96,
+      "location": 2,
+      "content": "啊我这边搜索的速度比较慢",
+      "music": 0.0
+    },
+    {
+      "from": 291.18,
+      "to": 294.26,
+      "sid": 97,
+      "location": 2,
+      "content": "是因为设计的prompt比较长啊",
+      "music": 0.0
+    },
+    {
+      "from": 294.26,
+      "to": 296.7,
+      "sid": 98,
+      "location": 2,
+      "content": "我需要他的回答是比较高质量",
+      "music": 0.0
+    },
+    {
+      "from": 296.7,
+      "to": 299.94,
+      "sid": 99,
+      "location": 2,
+      "content": "并且是能够考虑到我的全局啊",
+      "music": 0.0
+    },
+    {
+      "from": 299.94,
+      "to": 301.46,
+      "sid": 100,
+      "location": 2,
+      "content": "对话背景",
+      "music": 0.0
+    },
+    {
+      "from": 305.94,
+      "to": 311.12,
+      "sid": 101,
+      "location": 2,
+      "content": "OK那这边额AI就返回了对应的问题",
+      "music": 0.0
+    },
+    {
+      "from": 311.12,
+      "to": 315.2,
+      "sid": 102,
+      "location": 2,
+      "content": "然后假如我想深入再了解某一个知识点",
+      "music": 0.0
+    },
+    {
+      "from": 315.2,
+      "to": 316.64,
+      "sid": 103,
+      "location": 2,
+      "content": "其实我之前一个很大的痛点",
+      "music": 0.0
+    },
+    {
+      "from": 316.64,
+      "to": 319.56,
+      "sid": 104,
+      "location": 2,
+      "content": "就是我对话会被AI冲走",
+      "music": 0.0
+    },
+    {
+      "from": 319.56,
+      "to": 325.54,
+      "sid": 105,
+      "location": 2,
+      "content": "所以有时候我需要去华瓷进行速览解释",
+      "music": 0.0
+    },
+    {
+      "from": 326.18,
+      "to": 330.5,
+      "sid": 106,
+      "location": 2,
+      "content": "让AI去返回这个知识点的额背意思",
+      "music": 0.0
+    },
+    {
+      "from": 330.5,
+      "to": 333.8,
+      "sid": 107,
+      "location": 2,
+      "content": "当然也是在这个语境下",
+      "music": 0.0
+    },
+    {
+      "from": 333.8,
+      "to": 336.16,
+      "sid": 108,
+      "location": 2,
+      "content": "它代表的意思",
+      "music": 0.0
+    },
+    {
+      "from": 336.97,
+      "to": 341.35,
+      "sid": 109,
+      "location": 2,
+      "content": "AI就会就会返回这个啊专业名词",
+      "music": 0.0
+    },
+    {
+      "from": 341.35,
+      "to": 342.57,
+      "sid": 110,
+      "location": 2,
+      "content": "它到底是什么意思",
+      "music": 0.0
+    },
+    {
+      "from": 342.57,
+      "to": 344.03,
+      "sid": 111,
+      "location": 2,
+      "content": "比如说我还是不懂",
+      "music": 0.0
+    },
+    {
+      "from": 344.03,
+      "to": 345.73,
+      "sid": 112,
+      "location": 2,
+      "content": "那我可以继续划词",
+      "music": 0.0
+    },
+    {
+      "from": 345.73,
+      "to": 347.73,
+      "sid": 113,
+      "location": 2,
+      "content": "一层一层去啊",
+      "music": 0.0
+    },
+    {
+      "from": 347.73,
+      "to": 349.159,
+      "sid": 114,
+      "location": 2,
+      "content": "继续升问",
+      "music": 0.0
+    },
+    {
+      "from": 349.159,
+      "to": 352.45,
+      "sid": 115,
+      "location": 2,
+      "content": "最终把啊整段的对话",
+      "music": 0.0
+    },
+    {
+      "from": 352.45,
+      "to": 354.71,
+      "sid": 116,
+      "location": 2,
+      "content": "这一段对话的知识点全部搞懂之后",
+      "music": 0.0
+    },
+    {
+      "from": 354.71,
+      "to": 357.87,
+      "sid": 117,
+      "location": 2,
+      "content": "我滑环的所有词没有生词",
+      "music": 0.0
+    },
+    {
+      "from": 357.87,
+      "to": 362.399,
+      "sid": 118,
+      "location": 2,
+      "content": "那这一段对话我才算是真正的呃搞懂了",
+      "music": 0.0
+    },
+    {
+      "from": 362.399,
+      "to": 363.779,
+      "sid": 119,
+      "location": 2,
+      "content": "那其实这样的话",
+      "music": 0.0
+    },
+    {
+      "from": 363.779,
+      "to": 368.539,
+      "sid": 120,
+      "location": 2,
+      "content": "我这一个卡片的知识点就才算真正的学习完成",
+      "music": 0.0
+    },
+    {
+      "from": 371.18,
+      "to": 373.18,
+      "sid": 121,
+      "location": 2,
+      "content": "OK假如我这边已经没有",
+      "music": 0.0
+    },
+    {
+      "from": 373.18,
+      "to": 375.06,
+      "sid": 122,
+      "location": 2,
+      "content": "在没有不了解的知识点了",
+      "music": 0.0
+    },
+    {
+      "from": 375.06,
+      "to": 378.03,
+      "sid": 123,
+      "location": 2,
+      "content": "那我这一块卡片就等于说是学完了呃",
+      "music": 0.0
+    },
+    {
+      "from": 378.03,
+      "to": 381.89,
+      "sid": 124,
+      "location": 2,
+      "content": "那学完之后后续如果说我还想再找到",
+      "music": 0.0
+    },
+    {
+      "from": 381.89,
+      "to": 385.03,
+      "sid": 125,
+      "location": 2,
+      "content": "通过右侧的图找到我当时的对话",
+      "music": 0.0
+    },
+    {
+      "from": 385.03,
+      "to": 387.13,
+      "sid": 126,
+      "location": 2,
+      "content": "可以点这里的深入啊",
+      "music": 0.0
+    },
+    {
+      "from": 387.13,
+      "to": 390.97,
+      "sid": 127,
+      "location": 2,
+      "content": "去来来定位到左侧的对应的对话框",
+      "music": 0.0
+    },
+    {
+      "from": 390.97,
+      "to": 393.01,
+      "sid": 128,
+      "location": 2,
+      "content": "那整套系统的设计",
+      "music": 0.0
+    },
+    {
+      "from": 393.01,
+      "to": 396.91,
+      "sid": 129,
+      "location": 2,
+      "content": "其实主要还是在于结构化的去展示知识点啊",
+      "music": 0.0
+    },
+    {
+      "from": 396.91,
+      "to": 398.27,
+      "sid": 130,
+      "location": 2,
+      "content": "让我能够在学习的时候",
+      "music": 0.0
+    },
+    {
+      "from": 398.27,
+      "to": 400.85,
+      "sid": 131,
+      "location": 2,
+      "content": "不用去纠结到底继续学什么啊",
+      "music": 0.0
+    },
+    {
+      "from": 400.85,
+      "to": 403.12,
+      "sid": 132,
+      "location": 2,
+      "content": "以及要学什么以及学多深",
+      "music": 0.0
+    },
+    {
+      "from": 403.12,
+      "to": 405.9,
+      "sid": 133,
+      "location": 2,
+      "content": "假如我要学的很深啊",
+      "music": 0.0
+    },
+    {
+      "from": 405.9,
+      "to": 409.44,
+      "sid": 134,
+      "location": 2,
+      "content": "我也可以去在不冲走这一段对话的情况下",
+      "music": 0.0
+    },
+    {
+      "from": 409.44,
+      "to": 413.59,
+      "sid": 135,
+      "location": 2,
+      "content": "把所有的问题点啊给给梳理清楚",
+      "music": 0.0
+    },
+    {
+      "from": 413.59,
+      "to": 415.11,
+      "sid": 136,
+      "location": 2,
+      "content": "以及呃追问到底",
+      "music": 0.0
+    },
+    {
+      "from": 415.11,
+      "to": 418.52,
+      "sid": 137,
+      "location": 2,
+      "content": "把把问题点给啊所有的弄弄明白",
+      "music": 0.0
+    },
+    {
+      "from": 418.52,
+      "to": 420.74,
+      "sid": 138,
+      "location": 2,
+      "content": "那我认为这样的学习啊",
+      "music": 0.0
+    },
+    {
+      "from": 420.74,
+      "to": 424.05,
+      "sid": 139,
+      "location": 2,
+      "content": "过程对我来说是更酣畅淋漓的",
+      "music": 0.0
+    },
+    {
+      "from": 424.05,
+      "to": 427.37,
+      "sid": 140,
+      "location": 2,
+      "content": "也就是说我不会被呃我我的心流状态",
+      "music": 0.0
+    },
+    {
+      "from": 427.37,
+      "to": 431.24,
+      "sid": 141,
+      "location": 2,
+      "content": "不会被一些啊产品上的痛点给打断",
+      "music": 0.0
+    },
+    {
+      "from": 431.24,
+      "to": 437.16,
+      "sid": 142,
+      "location": 2,
+      "content": "OK那是这是我的一个啊自己做的开源的系统",
+      "music": 0.0
+    },
+    {
+      "from": 441.34,
+      "to": 443.54,
+      "sid": 143,
+      "location": 2,
+      "content": "啊刚才录的比较着急",
+      "music": 0.0
+    },
+    {
+      "from": 443.54,
+      "to": 446.7,
+      "sid": 144,
+      "location": 2,
+      "content": "然后呃还有一些功能没有介绍完啊",
+      "music": 0.0
+    },
+    {
+      "from": 446.7,
+      "to": 449.88,
+      "sid": 145,
+      "location": 2,
+      "content": "而且这两呃这个功能还是比较重要的",
+      "music": 0.0
+    },
+    {
+      "from": 449.88,
+      "to": 457.3,
+      "sid": 146,
+      "location": 2,
+      "content": "嗯那在刚才说到这里有素兰解释呃",
+      "music": 0.0
+    },
+    {
+      "from": 457.3,
+      "to": 459.3,
+      "sid": 147,
+      "location": 2,
+      "content": "可以去看某一个知识点",
+      "music": 0.0
+    },
+    {
+      "from": 459.3,
+      "to": 460.9,
+      "sid": 148,
+      "location": 2,
+      "content": "它具体是什么意思",
+      "music": 0.0
+    },
+    {
+      "from": 460.9,
+      "to": 463.299,
+      "sid": 149,
+      "location": 2,
+      "content": "去深挖它背后的含义",
+      "music": 0.0
+    },
+    {
+      "from": 463.299,
+      "to": 467.059,
+      "sid": 150,
+      "location": 2,
+      "content": "去把某一个呃专业名词去搞懂啊",
+      "music": 0.0
+    },
+    {
+      "from": 467.059,
+      "to": 469.859,
+      "sid": 151,
+      "location": 2,
+      "content": "这个也是学习过程中的一种方法",
+      "music": 0.0
+    },
+    {
+      "from": 469.859,
+      "to": 471.6,
+      "sid": 152,
+      "location": 2,
+      "content": "具体什么方法也忘了",
+      "music": 0.0
+    },
+    {
+      "from": 473.109,
+      "to": 474.269,
+      "sid": 153,
+      "location": 2,
+      "content": "啊除此之外",
+      "music": 0.0
+    },
+    {
+      "from": 474.269,
+      "to": 478.629,
+      "sid": 154,
+      "location": 2,
+      "content": "额就是还有一个还有一个联网搜索的功能",
+      "music": 0.0
+    },
+    {
+      "from": 478.629,
+      "to": 480.91,
+      "sid": 155,
+      "location": 2,
+      "content": "是比较好用的啊",
+      "music": 0.0
+    },
+    {
+      "from": 480.91,
+      "to": 482.89,
+      "sid": 156,
+      "location": 2,
+      "content": "可以直接搜索关键词",
+      "music": 0.0
+    },
+    {
+      "from": 482.89,
+      "to": 487.07,
+      "sid": 157,
+      "location": 2,
+      "content": "然后用any search去搜到相关的呃",
+      "music": 0.0
+    },
+    {
+      "from": 487.07,
+      "to": 488.39,
+      "sid": 158,
+      "location": 2,
+      "content": "比较有用的文章",
+      "music": 0.0
+    },
+    {
+      "from": 488.39,
+      "to": 490.71,
+      "sid": 159,
+      "location": 2,
+      "content": "而且文章质量还比较高",
+      "music": 0.0
+    },
+    {
+      "from": 491.75,
+      "to": 494.85,
+      "sid": 160,
+      "location": 2,
+      "content": "OK那这个功能是一个补充的功能",
+      "music": 0.0
+    },
+    {
+      "from": 494.85,
+      "to": 495.67,
+      "sid": 161,
+      "location": 2,
+      "content": "那其实对我来说",
+      "music": 0.0
+    },
+    {
+      "from": 495.67,
+      "to": 499.159,
+      "sid": 162,
+      "location": 2,
+      "content": "我觉得最重要的一个功能就在于这个拆分拆分",
+      "music": 0.0
+    },
+    {
+      "from": 499.159,
+      "to": 501.359,
+      "sid": 163,
+      "location": 2,
+      "content": "因为在平时啊",
+      "music": 0.0
+    },
+    {
+      "from": 501.359,
+      "to": 504.39,
+      "sid": 164,
+      "location": 2,
+      "content": "比如说我自己没有这套学习系统之前呃",
+      "music": 0.0
+    },
+    {
+      "from": 504.39,
+      "to": 507.85,
+      "sid": 165,
+      "location": 2,
+      "content": "我会自己习惯去做这个思维导图",
+      "music": 0.0
+    },
+    {
+      "from": 507.85,
+      "to": 509.57,
+      "sid": 166,
+      "location": 2,
+      "content": "在学习中做思维导图",
+      "music": 0.0
+    },
+    {
+      "from": 509.57,
+      "to": 511.39,
+      "sid": 167,
+      "location": 2,
+      "content": "那做思维导图的时候",
+      "music": 0.0
+    },
+    {
+      "from": 511.39,
+      "to": 515.18,
+      "sid": 168,
+      "location": 2,
+      "content": "我的一个很大的决策成本在于啊",
+      "music": 0.0
+    },
+    {
+      "from": 515.18,
+      "to": 516.88,
+      "sid": 169,
+      "location": 2,
+      "content": "我什么时候去拆分知识点",
+      "music": 0.0
+    },
+    {
+      "from": 516.88,
+      "to": 518.9,
+      "sid": 170,
+      "location": 2,
+      "content": "以及我怎么样去拆",
+      "music": 0.0
+    },
+    {
+      "from": 518.9,
+      "to": 522.01,
+      "sid": 171,
+      "location": 2,
+      "content": "那怎么样去拆知识点",
+      "music": 0.0
+    },
+    {
+      "from": 522.01,
+      "to": 525.93,
+      "sid": 172,
+      "location": 2,
+      "content": "其实我们会有很多的拆分的这种角度",
+      "music": 0.0
+    },
+    {
+      "from": 525.93,
+      "to": 528.38,
+      "sid": 173,
+      "location": 2,
+      "content": "就是切入的角度呃",
+      "music": 0.0
+    },
+    {
+      "from": 528.38,
+      "to": 529.39,
+      "sid": 174,
+      "location": 2,
+      "content": "举个例子",
+      "music": 0.0
+    },
+    {
+      "from": 529.39,
+      "to": 531.83,
+      "sid": 175,
+      "location": 2,
+      "content": "rag基本工作流程",
+      "music": 0.0
+    },
+    {
+      "from": 531.83,
+      "to": 534.19,
+      "sid": 176,
+      "location": 2,
+      "content": "那如果让你再去细分分类的话",
+      "music": 0.0
+    },
+    {
+      "from": 534.19,
+      "to": 535.99,
+      "sid": 177,
+      "location": 2,
+      "content": "你有很多个角度去分类",
+      "music": 0.0
+    },
+    {
+      "from": 535.99,
+      "to": 539.6,
+      "sid": 178,
+      "location": 2,
+      "content": "比如说嗯有哪些技术路线啊",
+      "music": 0.0
+    },
+    {
+      "from": 539.6,
+      "to": 542.42,
+      "sid": 179,
+      "location": 2,
+      "content": "或者说有哪些分类的方法啊",
+      "music": 0.0
+    },
+    {
+      "from": 542.42,
+      "to": 548.02,
+      "sid": 180,
+      "location": 2,
+      "content": "或者需要或者说构建这个rag的这个几个步骤",
+      "music": 0.0
+    },
+    {
+      "from": 548.02,
+      "to": 549.76,
+      "sid": 181,
+      "location": 2,
+      "content": "也就是说按步骤来拆",
+      "music": 0.0
+    },
+    {
+      "from": 549.76,
+      "to": 551.5,
+      "sid": 182,
+      "location": 2,
+      "content": "那有很多拆分方法",
+      "music": 0.0
+    },
+    {
+      "from": 551.5,
+      "to": 556.2,
+      "sid": 183,
+      "location": 2,
+      "content": "所以这一步其实嗯是需要我们有一定决策成本",
+      "music": 0.0
+    },
+    {
+      "from": 556.2,
+      "to": 558.02,
+      "sid": 184,
+      "location": 2,
+      "content": "以及要仔细拆分的",
+      "music": 0.0
+    },
+    {
+      "from": 558.02,
+      "to": 559.8,
+      "sid": 185,
+      "location": 2,
+      "content": "那在这里啊",
+      "music": 0.0
+    },
+    {
+      "from": 559.8,
+      "to": 563.16,
+      "sid": 186,
+      "location": 2,
+      "content": "我做成了一个让AI帮我决策",
+      "music": 0.0
+    },
+    {
+      "from": 566.5,
+      "to": 568.2,
+      "sid": 187,
+      "location": 2,
+      "content": "那他可以",
+      "music": 0.0
+    },
+    {
+      "from": 568.2,
+      "to": 571.74,
+      "sid": 188,
+      "location": 2,
+      "content": "比如说我现在想按照典型的场景来拆分",
+      "music": 0.0
+    },
+    {
+      "from": 573.1,
+      "to": 575.18,
+      "sid": 189,
+      "location": 2,
+      "content": "他就会帮我去进行拆分",
+      "music": 0.0
+    },
+    {
+      "from": 583.98,
+      "to": 585.64,
+      "sid": 190,
+      "location": 2,
+      "content": "OK拆分了之后",
+      "music": 0.0
+    },
+    {
+      "from": 585.64,
+      "to": 589.34,
+      "sid": 191,
+      "location": 2,
+      "content": "他会把这一个子节点放在这里",
+      "music": 0.0
+    },
+    {
+      "from": 589.34,
+      "to": 593.54,
+      "sid": 192,
+      "location": 2,
+      "content": "然后啊假如我想继续拆分",
+      "music": 0.0
+    },
+    {
+      "from": 594.06,
+      "to": 599.16,
+      "sid": 193,
+      "location": 2,
+      "content": "我想按照其他的方式再把这个知识点进行拆分",
+      "music": 0.0
+    },
+    {
+      "from": 599.16,
+      "to": 601.1,
+      "sid": 194,
+      "location": 2,
+      "content": "因为可能这是一个比较重要的知识点",
+      "music": 0.0
+    },
+    {
+      "from": 601.1,
+      "to": 603.21,
+      "sid": 195,
+      "location": 2,
+      "content": "我想挖的更细",
+      "music": 0.0
+    },
+    {
+      "from": 603.55,
+      "to": 608.47,
+      "sid": 196,
+      "location": 2,
+      "content": "比如说我可以按照啊核心组件来拆分",
+      "music": 0.0
+    },
+    {
+      "from": 609.86,
+      "to": 611.87,
+      "sid": 197,
+      "location": 2,
+      "content": "哪页会帮我继续拆分",
+      "music": 0.0
+    },
+    {
+      "from": 611.87,
+      "to": 615.09,
+      "sid": 198,
+      "location": 2,
+      "content": "那这里他帮我用rap工作流的典型场景",
+      "music": 0.0
+    },
+    {
+      "from": 615.09,
+      "to": 616.71,
+      "sid": 199,
+      "location": 2,
+      "content": "用例进行拆分",
+      "music": 0.0
+    },
+    {
+      "from": 616.71,
+      "to": 621.74,
+      "sid": 200,
+      "location": 2,
+      "content": "那可以看到这里就有很多的案例场景应用场景",
+      "music": 0.0
+    },
+    {
+      "from": 625.34,
+      "to": 629.38,
+      "sid": 201,
+      "location": 2,
+      "content": "那现在是在按照另一种拆分方式去拆分",
+      "music": 0.0
+    },
+    {
+      "from": 640.74,
+      "to": 643.2,
+      "sid": 202,
+      "location": 2,
+      "content": "那在拆分之余啊",
+      "music": 0.0
+    },
+    {
+      "from": 643.2,
+      "to": 645.38,
+      "sid": 203,
+      "location": 2,
+      "content": "再给大家看一下我做的这个检索功能",
+      "music": 0.0
+    },
+    {
+      "from": 645.38,
+      "to": 648.86,
+      "sid": 204,
+      "location": 2,
+      "content": "这个检索是呃输入关键词之后",
+      "music": 0.0
+    },
+    {
+      "from": 648.86,
+      "to": 650.26,
+      "sid": 205,
+      "location": 2,
+      "content": "关键词会给到AI",
+      "music": 0.0
+    },
+    {
+      "from": 650.26,
+      "to": 653.99,
+      "sid": 206,
+      "location": 2,
+      "content": "AI再会去检索每一张卡片的简要摘要",
+      "music": 0.0
+    },
+    {
+      "from": 653.99,
+      "to": 658.11,
+      "sid": 207,
+      "location": 2,
+      "content": "然后去匹配最相关的卡片给到结果",
+      "music": 0.0
+    },
+    {
+      "from": 658.65,
+      "to": 660.49,
+      "sid": 208,
+      "location": 2,
+      "content": "OK那这边就拆分完了",
+      "music": 0.0
+    },
+    {
+      "from": 660.49,
+      "to": 663.09,
+      "sid": 209,
+      "location": 2,
+      "content": "按照另一个维度进行了拆分",
+      "music": 0.0
+    },
+    {
+      "from": 664.88,
+      "to": 666.72,
+      "sid": 210,
+      "location": 2,
+      "content": "所以整套系统的话",
+      "music": 0.0
+    },
+    {
+      "from": 666.72,
+      "to": 670.6,
+      "sid": 211,
+      "location": 2,
+      "content": "其实是很大程度上能够辅助我的学习过程啊",
+      "music": 0.0
+    },
+    {
+      "from": 670.6,
+      "to": 674.48,
+      "sid": 212,
+      "location": 2,
+      "content": "让我更加快速一呃的进入心流状态",
+      "music": 0.0
+    },
+    {
+      "from": 674.48,
+      "to": 676.88,
+      "sid": 213,
+      "location": 2,
+      "content": "并且不会被打断",
+      "music": 0.0
+    },
+    {
+      "from": 676.88,
+      "to": 680.36,
+      "sid": 214,
+      "location": 2,
+      "content": "OK那谢谢大家观看这个视频",
+      "music": 0.0
+    }
+  ]
+}

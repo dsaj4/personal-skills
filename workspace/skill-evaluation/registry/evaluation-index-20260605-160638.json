@@ -1,0 +1,34 @@
+﻿[
+    {
+        "name":  "pptx-generator",
+        "status":  "unreviewed",
+        "cardStatus":  "unreviewed",
+        "candidate":  "pptx-generator",
+        "path":  "E:\\Project\\personal-skills\\workspace\\skill-evaluation\\candidates\\unreviewed\\pptx-generator\\SKILL.md",
+        "candidatePath":  "E:\\Project\\personal-skills\\workspace\\skill-evaluation\\candidates\\unreviewed\\pptx-generator",
+        "relativePath":  ".\\workspace\\skill-evaluation\\candidates\\unreviewed\\pptx-generator",
+        "hasEvaluationCard":  true,
+        "evaluationCard":  "E:\\Project\\personal-skills\\workspace\\skill-evaluation\\candidates\\unreviewed\\pptx-generator\\evaluation-card.md",
+        "recommendedAction":  "merge useful references into slides, then retire or keep as backup-only",
+        "lastReviewedAt":  "2026-06-05",
+        "files":  7,
+        "kb":  63,
+        "description":  "\"Generate, edit, and read PowerPoint presentations. Create from scratch with PptxGenJS (cover, TOC, content, section divider, summary slides), edit existing PPTX via XML workflows, or extract text with markitdown. Triggers: PPT, PPTX, PowerPoint, presentation, slide, deck, slides.\""
+    },
+    {
+        "name":  "search-layer",
+        "status":  "unreviewed",
+        "cardStatus":  "unreviewed",
+        "candidate":  "search-layer",
+        "path":  "E:\\Project\\personal-skills\\workspace\\skill-evaluation\\candidates\\unreviewed\\search-layer\\SKILL.md",
+        "candidatePath":  "E:\\Project\\personal-skills\\workspace\\skill-evaluation\\candidates\\unreviewed\\search-layer",
+        "relativePath":  ".\\workspace\\skill-evaluation\\candidates\\unreviewed\\search-layer",
+        "hasEvaluationCard":  true,
+        "evaluationCard":  "E:\\Project\\personal-skills\\workspace\\skill-evaluation\\candidates\\unreviewed\\search-layer\\evaluation-card.md",
+        "recommendedAction":  "revise before restoring; narrow trigger and add environment readiness checks",
+        "lastReviewedAt":  "2026-06-05",
+        "files":  9,
+        "kb":  119.4,
+        "description":  "\u003e DEFAULT search tool for ALL search/lookup needs. Multi-source search and deduplication layer with intent-aware scoring. Integrates Brave Search (web_search), Exa, Tavily, and Grok to provide high-coverage, high-quality results. Automatically classifies query intent and adjusts search strategy, scoring weights, and result synthesis. Use for ANY query that requires web search — factual lookups, research, news, comparisons, resource finding, \"what is X\", status checks, etc. Do NOT use raw web_search directly; always route through this skill."
+    }
+]

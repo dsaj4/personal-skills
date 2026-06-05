@@ -1,0 +1,4 @@
+interface:
+  display_name: "Hotspot Collector Bilibili"
+  short_description: "Manage Bilibili collection flows."
+  default_prompt: "Use Hotspot Collector's Bilibili subscription, hotspot, following, or subtitle workflows."
